@@ -1,0 +1,1265 @@
+{
+  "silence": {
+    "seconds": 0.2,
+    "sample_rate": 44100,
+    "channels": 1,
+    "sample_width_bytes": 2,
+    "encoding": "pcm_s16le",
+    "content": "digital silence (all zero samples)",
+    "generated_from": "Python stdlib wave module writing all-zero PCM frames",
+    "wav_sha256": "881c4facb42744aabf4ff7f37d71f296934aa2445473ed9e6336a80ae9852758",
+    "wav_bytes": 17684
+  },
+  "writer_format_combinations": 40,
+  "formats_present": [
+    "ape",
+    "flac",
+    "mp3",
+    "mp4",
+    "opus"
+  ],
+  "deterministic_all": true,
+  "determinism_note": "Two independent full generations from generated silence; digests compared. Container normalizations: Ogg serial fixed to 1 with CRC re-computation; MP4 mvhd/tkhd/mdhd timestamps zeroed. Tag payloads/audio are untouched.",
+  "fixtures": [
+    {
+      "profile": "mutagen-mp3-v24",
+      "writer_tool": "mutagen",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "mutagen-mp3-v24__mp3.mp3",
+      "description": "mutagen ID3v2.4 frames with two text values",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 2248,
+      "sha256": "7ce0146baefc31c4995f9f2320954df05697d59bf033d6419f3da5624d5d4f37",
+      "silence_derived": true,
+      "sha256_run1": "7ce0146baefc31c4995f9f2320954df05697d59bf033d6419f3da5624d5d4f37",
+      "sha256_run2": "7ce0146baefc31c4995f9f2320954df05697d59bf033d6419f3da5624d5d4f37",
+      "size_run1": 2248,
+      "size_run2": 2248,
+      "deterministic": true,
+      "path": ".runtime/work/run1/mutagen-mp3-v24__mp3.mp3"
+    },
+    {
+      "profile": "mutagen-mp3-v23",
+      "writer_tool": "mutagen",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "mutagen-mp3-v23__mp3.mp3",
+      "description": "mutagen saved as ID3v2.3 (tool downgrades to slash-joined text)",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 2312,
+      "sha256": "7838413a6914bbf1f84ca8bb896442550664c08543c24c863cb84c4a04e15aa5",
+      "silence_derived": true,
+      "sha256_run1": "7838413a6914bbf1f84ca8bb896442550664c08543c24c863cb84c4a04e15aa5",
+      "sha256_run2": "7838413a6914bbf1f84ca8bb896442550664c08543c24c863cb84c4a04e15aa5",
+      "size_run1": 2312,
+      "size_run2": 2312,
+      "deterministic": true,
+      "path": ".runtime/work/run1/mutagen-mp3-v23__mp3.mp3"
+    },
+    {
+      "profile": "mutagen-mp3-apev2",
+      "writer_tool": "mutagen",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "mutagen-mp3-apev2__mp3.mp3",
+      "description": "mutagen APEv2 tag on MP3 (NUL-separated item values)",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1291,
+      "sha256": "caa630817744846055e5f611a2394d1127cf6e934514c09a349a957aac8f8a84",
+      "silence_derived": true,
+      "sha256_run1": "caa630817744846055e5f611a2394d1127cf6e934514c09a349a957aac8f8a84",
+      "sha256_run2": "caa630817744846055e5f611a2394d1127cf6e934514c09a349a957aac8f8a84",
+      "size_run1": 1291,
+      "size_run2": 1291,
+      "deterministic": true,
+      "path": ".runtime/work/run1/mutagen-mp3-apev2__mp3.mp3"
+    },
+    {
+      "profile": "mutagen-mp4",
+      "writer_tool": "mutagen",
+      "format": "mp4",
+      "ext": ".m4a",
+      "filename": "mutagen-mp4__mp4.m4a",
+      "description": "mutagen MP4 iTunes atoms with two data values",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 2105,
+      "sha256": "94fcaf467a5b5dddfbc1c468634a21cd1af087cf0181fb3201060321897097fe",
+      "silence_derived": true,
+      "sha256_run1": "94fcaf467a5b5dddfbc1c468634a21cd1af087cf0181fb3201060321897097fe",
+      "sha256_run2": "94fcaf467a5b5dddfbc1c468634a21cd1af087cf0181fb3201060321897097fe",
+      "size_run1": 2105,
+      "size_run2": 2105,
+      "deterministic": true,
+      "path": ".runtime/work/run1/mutagen-mp4__mp4.m4a"
+    },
+    {
+      "profile": "mutagen-flac",
+      "writer_tool": "mutagen",
+      "format": "flac",
+      "ext": ".flac",
+      "filename": "mutagen-flac__flac.flac",
+      "description": "mutagen repeated Vorbis comments",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 8310,
+      "sha256": "713ffc12df07ecc6f092382d3f69a64f56d13ee6b96b21ee62e1c52aa1f472a3",
+      "silence_derived": true,
+      "sha256_run1": "713ffc12df07ecc6f092382d3f69a64f56d13ee6b96b21ee62e1c52aa1f472a3",
+      "sha256_run2": "713ffc12df07ecc6f092382d3f69a64f56d13ee6b96b21ee62e1c52aa1f472a3",
+      "size_run1": 8310,
+      "size_run2": 8310,
+      "deterministic": true,
+      "path": ".runtime/work/run1/mutagen-flac__flac.flac"
+    },
+    {
+      "profile": "mutagen-opus",
+      "writer_tool": "mutagen",
+      "format": "opus",
+      "ext": ".opus",
+      "filename": "mutagen-opus__opus.opus",
+      "description": "mutagen repeated Opus Vorbis comments",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1521,
+      "sha256": "4eaab96623162f9065f8bc0a6cd54a49b0b17ed7613e6b189c3b2a0921a26f03",
+      "silence_derived": true,
+      "sha256_run1": "4eaab96623162f9065f8bc0a6cd54a49b0b17ed7613e6b189c3b2a0921a26f03",
+      "sha256_run2": "4eaab96623162f9065f8bc0a6cd54a49b0b17ed7613e6b189c3b2a0921a26f03",
+      "size_run1": 1521,
+      "size_run2": 1521,
+      "deterministic": true,
+      "path": ".runtime/work/run1/mutagen-opus__opus.opus"
+    },
+    {
+      "profile": "mutagen-ape",
+      "writer_tool": "mutagen",
+      "format": "ape",
+      "ext": ".ape",
+      "filename": "mutagen-ape__ape.ape",
+      "description": "mutagen APEv2 NUL-separated item values",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 309,
+      "sha256": "ac1d92422044974693c7161cae3fb4e362ba6a5b7c7492cfeace0046a8b9d365",
+      "silence_derived": true,
+      "sha256_run1": "ac1d92422044974693c7161cae3fb4e362ba6a5b7c7492cfeace0046a8b9d365",
+      "sha256_run2": "ac1d92422044974693c7161cae3fb4e362ba6a5b7c7492cfeace0046a8b9d365",
+      "size_run1": 309,
+      "size_run2": 309,
+      "deterministic": true,
+      "path": ".runtime/work/run1/mutagen-ape__ape.ape"
+    },
+    {
+      "profile": "taglib-mp3-v24",
+      "writer_tool": "taglib",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "taglib-mp3-v24__mp3.mp3",
+      "description": "TagLib 2.2.1 ID3v2.4 multi-string TPE1/TPE2/TCON",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 2244,
+      "sha256": "55caf3c613787579086a69bde435ace2d5d2f4bd0057225c7ded801342e23a46",
+      "silence_derived": true,
+      "sha256_run1": "55caf3c613787579086a69bde435ace2d5d2f4bd0057225c7ded801342e23a46",
+      "sha256_run2": "55caf3c613787579086a69bde435ace2d5d2f4bd0057225c7ded801342e23a46",
+      "size_run1": 2244,
+      "size_run2": 2244,
+      "deterministic": true,
+      "path": ".runtime/work/run1/taglib-mp3-v24__mp3.mp3"
+    },
+    {
+      "profile": "taglib-mp3-v23",
+      "writer_tool": "taglib",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "taglib-mp3-v23__mp3.mp3",
+      "description": "TagLib 2.2.1 ID3v2.3 multi-string (NUL-separated in v2.3 frame)",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 2305,
+      "sha256": "a23606a7a6e2082262df4d7f5e0b6464b8bb66f4d2c64f345d18fe082075a035",
+      "silence_derived": true,
+      "sha256_run1": "a23606a7a6e2082262df4d7f5e0b6464b8bb66f4d2c64f345d18fe082075a035",
+      "sha256_run2": "a23606a7a6e2082262df4d7f5e0b6464b8bb66f4d2c64f345d18fe082075a035",
+      "size_run1": 2305,
+      "size_run2": 2305,
+      "deterministic": true,
+      "path": ".runtime/work/run1/taglib-mp3-v23__mp3.mp3"
+    },
+    {
+      "profile": "taglib-mp4",
+      "writer_tool": "taglib",
+      "format": "mp4",
+      "ext": ".m4a",
+      "filename": "taglib-mp4__mp4.m4a",
+      "description": "TagLib 2.2.1 MP4 multi-value items",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1889,
+      "sha256": "db3a22b71042257ca75cccc13b273a02ad7f57cbb8126d5d1b650a0017aa39f4",
+      "silence_derived": true,
+      "sha256_run1": "db3a22b71042257ca75cccc13b273a02ad7f57cbb8126d5d1b650a0017aa39f4",
+      "sha256_run2": "db3a22b71042257ca75cccc13b273a02ad7f57cbb8126d5d1b650a0017aa39f4",
+      "size_run1": 1889,
+      "size_run2": 1889,
+      "deterministic": true,
+      "path": ".runtime/work/run1/taglib-mp4__mp4.m4a"
+    },
+    {
+      "profile": "taglib-flac",
+      "writer_tool": "taglib",
+      "format": "flac",
+      "ext": ".flac",
+      "filename": "taglib-flac__flac.flac",
+      "description": "TagLib 2.2.1 XiphComment repeated fields",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 4340,
+      "sha256": "d24a796eb2bfc72f2d8e6602d12f1640db23dc74c4d954a17a38ad6e82bf5b27",
+      "silence_derived": true,
+      "sha256_run1": "d24a796eb2bfc72f2d8e6602d12f1640db23dc74c4d954a17a38ad6e82bf5b27",
+      "sha256_run2": "d24a796eb2bfc72f2d8e6602d12f1640db23dc74c4d954a17a38ad6e82bf5b27",
+      "size_run1": 4340,
+      "size_run2": 4340,
+      "deterministic": true,
+      "path": ".runtime/work/run1/taglib-flac__flac.flac"
+    },
+    {
+      "profile": "taglib-opus",
+      "writer_tool": "taglib",
+      "format": "opus",
+      "ext": ".opus",
+      "filename": "taglib-opus__opus.opus",
+      "description": "TagLib 2.2.1 Opus XiphComment repeated fields",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 493,
+      "sha256": "cd5f9b9b51bf6125abca025fc9b1bf82a9fb305f44451c8f8b0b95fa3afdf714",
+      "silence_derived": true,
+      "sha256_run1": "cd5f9b9b51bf6125abca025fc9b1bf82a9fb305f44451c8f8b0b95fa3afdf714",
+      "sha256_run2": "cd5f9b9b51bf6125abca025fc9b1bf82a9fb305f44451c8f8b0b95fa3afdf714",
+      "size_run1": 493,
+      "size_run2": 493,
+      "deterministic": true,
+      "path": ".runtime/work/run1/taglib-opus__opus.opus"
+    },
+    {
+      "profile": "taglib-ape",
+      "writer_tool": "taglib",
+      "format": "ape",
+      "ext": ".ape",
+      "filename": "taglib-ape__ape.ape",
+      "description": "TagLib 2.2.1 APE::Tag multi-value items",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 309,
+      "sha256": "6cbe94f33434dcc92a03ecdad3a94914a1d3ebd9da6a5e70109beb9e050f9eff",
+      "silence_derived": true,
+      "sha256_run1": "6cbe94f33434dcc92a03ecdad3a94914a1d3ebd9da6a5e70109beb9e050f9eff",
+      "sha256_run2": "6cbe94f33434dcc92a03ecdad3a94914a1d3ebd9da6a5e70109beb9e050f9eff",
+      "size_run1": 309,
+      "size_run2": 309,
+      "deterministic": true,
+      "path": ".runtime/work/run1/taglib-ape__ape.ape"
+    },
+    {
+      "profile": "kid3-mp3",
+      "writer_tool": "kid3-cli",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "kid3-mp3__mp3.mp3",
+      "description": "kid3-cli '|' multi-value set on MP3 (ID3v2.4)",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 2242,
+      "sha256": "ed3328aca9b38bbd9a8667b1cdd65b6d19ffc6c25901f9bcfc2c1a586a36ba75",
+      "silence_derived": true,
+      "sha256_run1": "ed3328aca9b38bbd9a8667b1cdd65b6d19ffc6c25901f9bcfc2c1a586a36ba75",
+      "sha256_run2": "ed3328aca9b38bbd9a8667b1cdd65b6d19ffc6c25901f9bcfc2c1a586a36ba75",
+      "size_run1": 2242,
+      "size_run2": 2242,
+      "deterministic": true,
+      "path": ".runtime/work/run1/kid3-mp3__mp3.mp3"
+    },
+    {
+      "profile": "kid3-mp3-apev2",
+      "writer_tool": "kid3-cli",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "kid3-mp3-apev2__mp3.mp3",
+      "description": "kid3-cli '|' multi-value set on MP3 APEv2 tag (tag 3)",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1290,
+      "sha256": "f36f7b5a2f813653dd57328d3c06a5b366235ed60d81e4b950ef8daaa1472a3a",
+      "silence_derived": true,
+      "sha256_run1": "f36f7b5a2f813653dd57328d3c06a5b366235ed60d81e4b950ef8daaa1472a3a",
+      "sha256_run2": "f36f7b5a2f813653dd57328d3c06a5b366235ed60d81e4b950ef8daaa1472a3a",
+      "size_run1": 1290,
+      "size_run2": 1290,
+      "deterministic": true,
+      "path": ".runtime/work/run1/kid3-mp3-apev2__mp3.mp3"
+    },
+    {
+      "profile": "kid3-mp4",
+      "writer_tool": "kid3-cli",
+      "format": "mp4",
+      "ext": ".m4a",
+      "filename": "kid3-mp4__mp4.m4a",
+      "description": "kid3-cli '|' multi-value set on MP4",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1889,
+      "sha256": "db3a22b71042257ca75cccc13b273a02ad7f57cbb8126d5d1b650a0017aa39f4",
+      "silence_derived": true,
+      "sha256_run1": "db3a22b71042257ca75cccc13b273a02ad7f57cbb8126d5d1b650a0017aa39f4",
+      "sha256_run2": "db3a22b71042257ca75cccc13b273a02ad7f57cbb8126d5d1b650a0017aa39f4",
+      "size_run1": 1889,
+      "size_run2": 1889,
+      "deterministic": true,
+      "path": ".runtime/work/run1/kid3-mp4__mp4.m4a"
+    },
+    {
+      "profile": "kid3-flac",
+      "writer_tool": "kid3-cli",
+      "format": "flac",
+      "ext": ".flac",
+      "filename": "kid3-flac__flac.flac",
+      "description": "kid3-cli '|' multi-value set on FLAC (stored as literal pipe comment)",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 8310,
+      "sha256": "1449c23ec6573189b377403bd79ed24a139b8f08bf83b03e0efd02ad9569801a",
+      "silence_derived": true,
+      "sha256_run1": "1449c23ec6573189b377403bd79ed24a139b8f08bf83b03e0efd02ad9569801a",
+      "sha256_run2": "1449c23ec6573189b377403bd79ed24a139b8f08bf83b03e0efd02ad9569801a",
+      "size_run1": 8310,
+      "size_run2": 8310,
+      "deterministic": true,
+      "path": ".runtime/work/run1/kid3-flac__flac.flac"
+    },
+    {
+      "profile": "kid3-opus",
+      "writer_tool": "kid3-cli",
+      "format": "opus",
+      "ext": ".opus",
+      "filename": "kid3-opus__opus.opus",
+      "description": "kid3-cli '|' multi-value set on Opus (stored as literal pipe comment)",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 459,
+      "sha256": "ff236db6fe0428bf6f8e2578171cbb8fe2b990e2b807ad2670e1bbad2f76a6a0",
+      "silence_derived": true,
+      "sha256_run1": "ff236db6fe0428bf6f8e2578171cbb8fe2b990e2b807ad2670e1bbad2f76a6a0",
+      "sha256_run2": "ff236db6fe0428bf6f8e2578171cbb8fe2b990e2b807ad2670e1bbad2f76a6a0",
+      "size_run1": 459,
+      "size_run2": 459,
+      "deterministic": true,
+      "path": ".runtime/work/run1/kid3-opus__opus.opus"
+    },
+    {
+      "profile": "kid3-ape",
+      "writer_tool": "kid3-cli",
+      "format": "ape",
+      "ext": ".ape",
+      "filename": "kid3-ape__ape.ape",
+      "description": "kid3-cli '|' multi-value set on APE (NUL-separated)",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 308,
+      "sha256": "0f0f518899ad346150b4b78350e2a56ddbd41be42ec9832fa2383a70b091f81d",
+      "silence_derived": true,
+      "sha256_run1": "0f0f518899ad346150b4b78350e2a56ddbd41be42ec9832fa2383a70b091f81d",
+      "sha256_run2": "0f0f518899ad346150b4b78350e2a56ddbd41be42ec9832fa2383a70b091f81d",
+      "size_run1": 308,
+      "size_run2": 308,
+      "deterministic": true,
+      "path": ".runtime/work/run1/kid3-ape__ape.ape"
+    },
+    {
+      "profile": "ffmpeg-mp3-id3v24",
+      "writer_tool": "ffmpeg",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "ffmpeg-mp3-id3v24__mp3.mp3",
+      "description": "FFmpeg encode to MP3 ID3v2.4 with repeated -metadata artist=...",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1227,
+      "sha256": "7e7e90dd90e23b9397d8e097b5db11190d1c37e993cab45a8e9d57418873c0f0",
+      "silence_derived": true,
+      "sha256_run1": "7e7e90dd90e23b9397d8e097b5db11190d1c37e993cab45a8e9d57418873c0f0",
+      "sha256_run2": "7e7e90dd90e23b9397d8e097b5db11190d1c37e993cab45a8e9d57418873c0f0",
+      "size_run1": 1227,
+      "size_run2": 1227,
+      "deterministic": true,
+      "path": ".runtime/work/run1/ffmpeg-mp3-id3v24__mp3.mp3"
+    },
+    {
+      "profile": "ffmpeg-mp3-id3v23",
+      "writer_tool": "ffmpeg",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "ffmpeg-mp3-id3v23__mp3.mp3",
+      "description": "FFmpeg encode to MP3 ID3v2.3 with repeated -metadata artist=...",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1227,
+      "sha256": "ad34b3ef515ddbc653b4ed70dcbe8ae10c286962a6f789d76cbaa2fc7f1ac287",
+      "silence_derived": true,
+      "sha256_run1": "ad34b3ef515ddbc653b4ed70dcbe8ae10c286962a6f789d76cbaa2fc7f1ac287",
+      "sha256_run2": "ad34b3ef515ddbc653b4ed70dcbe8ae10c286962a6f789d76cbaa2fc7f1ac287",
+      "size_run1": 1227,
+      "size_run2": 1227,
+      "deterministic": true,
+      "path": ".runtime/work/run1/ffmpeg-mp3-id3v23__mp3.mp3"
+    },
+    {
+      "profile": "ffmpeg-mp3-apev2",
+      "writer_tool": "ffmpeg",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "ffmpeg-mp3-apev2__mp3.mp3",
+      "description": "FFmpeg remux base MP3 with -write_apetag 1 and repeated metadata",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1227,
+      "sha256": "de092b996e3ff5dfb2a8e7ea39ed475ed49932654c7fc5e51a85e86db2c28261",
+      "silence_derived": true,
+      "sha256_run1": "de092b996e3ff5dfb2a8e7ea39ed475ed49932654c7fc5e51a85e86db2c28261",
+      "sha256_run2": "de092b996e3ff5dfb2a8e7ea39ed475ed49932654c7fc5e51a85e86db2c28261",
+      "size_run1": 1227,
+      "size_run2": 1227,
+      "deterministic": true,
+      "path": ".runtime/work/run1/ffmpeg-mp3-apev2__mp3.mp3"
+    },
+    {
+      "profile": "ffmpeg-mp4-itunes",
+      "writer_tool": "ffmpeg",
+      "format": "mp4",
+      "ext": ".m4a",
+      "filename": "ffmpeg-mp4-itunes__mp4.m4a",
+      "description": "FFmpeg encode to MP4 iTunes atoms with repeated metadata",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 998,
+      "sha256": "9da542d91d74d674cc7c971c5c46c90e22469c283eb7ece1a5883612db06b633",
+      "silence_derived": true,
+      "sha256_run1": "9da542d91d74d674cc7c971c5c46c90e22469c283eb7ece1a5883612db06b633",
+      "sha256_run2": "9da542d91d74d674cc7c971c5c46c90e22469c283eb7ece1a5883612db06b633",
+      "size_run1": 998,
+      "size_run2": 998,
+      "deterministic": true,
+      "path": ".runtime/work/run1/ffmpeg-mp4-itunes__mp4.m4a"
+    },
+    {
+      "profile": "ffmpeg-mp4-mdta",
+      "writer_tool": "ffmpeg",
+      "format": "mp4",
+      "ext": ".m4a",
+      "filename": "ffmpeg-mp4-mdta__mp4.m4a",
+      "description": "FFmpeg remux base M4A with -movflags use_metadata_tags",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1232,
+      "sha256": "16f9ce24f67770407d16be4160826113780c0c912117aa5fd18a282f3fc09cf3",
+      "silence_derived": true,
+      "sha256_run1": "16f9ce24f67770407d16be4160826113780c0c912117aa5fd18a282f3fc09cf3",
+      "sha256_run2": "16f9ce24f67770407d16be4160826113780c0c912117aa5fd18a282f3fc09cf3",
+      "size_run1": 1232,
+      "size_run2": 1232,
+      "deterministic": true,
+      "path": ".runtime/work/run1/ffmpeg-mp4-mdta__mp4.m4a"
+    },
+    {
+      "profile": "ffmpeg-flac",
+      "writer_tool": "ffmpeg",
+      "format": "flac",
+      "ext": ".flac",
+      "filename": "ffmpeg-flac__flac.flac",
+      "description": "FFmpeg encode to FLAC with repeated metadata",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 8372,
+      "sha256": "d7581ea171dcecedba5e848449c453521251f38134349c7b423b748873d224b7",
+      "silence_derived": true,
+      "sha256_run1": "d7581ea171dcecedba5e848449c453521251f38134349c7b423b748873d224b7",
+      "sha256_run2": "d7581ea171dcecedba5e848449c453521251f38134349c7b423b748873d224b7",
+      "size_run1": 8372,
+      "size_run2": 8372,
+      "deterministic": true,
+      "path": ".runtime/work/run1/ffmpeg-flac__flac.flac"
+    },
+    {
+      "profile": "ffmpeg-opus",
+      "writer_tool": "ffmpeg",
+      "format": "opus",
+      "ext": ".opus",
+      "filename": "ffmpeg-opus__opus.opus",
+      "description": "FFmpeg encode to Opus with repeated metadata",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 429,
+      "sha256": "f5f8999f767efe1f7dd7c620736772b371336467f0ab6b468fd730adad7a45a0",
+      "silence_derived": true,
+      "sha256_run1": "f5f8999f767efe1f7dd7c620736772b371336467f0ab6b468fd730adad7a45a0",
+      "sha256_run2": "f5f8999f767efe1f7dd7c620736772b371336467f0ab6b468fd730adad7a45a0",
+      "size_run1": 429,
+      "size_run2": 429,
+      "deterministic": true,
+      "path": ".runtime/work/run1/ffmpeg-opus__opus.opus"
+    },
+    {
+      "profile": "tageditor-mp3-v24",
+      "writer_tool": "tageditor",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "tageditor-mp3-v24__mp3.mp3",
+      "description": "tageditor JS-API multi-value set on MP3 ID3v2.4",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1293,
+      "sha256": "2ff7d5f4a966ba050c03f3ab9ae535892acf52fa959308a3bc96b18f4d22f0c3",
+      "silence_derived": true,
+      "sha256_run1": "2ff7d5f4a966ba050c03f3ab9ae535892acf52fa959308a3bc96b18f4d22f0c3",
+      "sha256_run2": "2ff7d5f4a966ba050c03f3ab9ae535892acf52fa959308a3bc96b18f4d22f0c3",
+      "size_run1": 1293,
+      "size_run2": 1293,
+      "deterministic": true,
+      "path": ".runtime/work/run1/tageditor-mp3-v24__mp3.mp3"
+    },
+    {
+      "profile": "tageditor-mp3-v23",
+      "writer_tool": "tageditor",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "tageditor-mp3-v23__mp3.mp3",
+      "description": "tageditor JS-API multi-value set on MP3 ID3v2.3",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1293,
+      "sha256": "2ff7d5f4a966ba050c03f3ab9ae535892acf52fa959308a3bc96b18f4d22f0c3",
+      "silence_derived": true,
+      "sha256_run1": "2ff7d5f4a966ba050c03f3ab9ae535892acf52fa959308a3bc96b18f4d22f0c3",
+      "sha256_run2": "2ff7d5f4a966ba050c03f3ab9ae535892acf52fa959308a3bc96b18f4d22f0c3",
+      "size_run1": 1293,
+      "size_run2": 1293,
+      "deterministic": true,
+      "path": ".runtime/work/run1/tageditor-mp3-v23__mp3.mp3"
+    },
+    {
+      "profile": "tageditor-mp4",
+      "writer_tool": "tageditor",
+      "format": "mp4",
+      "ext": ".m4a",
+      "filename": "tageditor-mp4__mp4.m4a",
+      "description": "tageditor JS-API multi-value set on MP4",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1089,
+      "sha256": "b8c720208c59b3ef339a7c931e6bb7a56f1530c4b71458e7399b4acd1bbc8e1c",
+      "silence_derived": true,
+      "sha256_run1": "b8c720208c59b3ef339a7c931e6bb7a56f1530c4b71458e7399b4acd1bbc8e1c",
+      "sha256_run2": "b8c720208c59b3ef339a7c931e6bb7a56f1530c4b71458e7399b4acd1bbc8e1c",
+      "size_run1": 1089,
+      "size_run2": 1089,
+      "deterministic": true,
+      "path": ".runtime/work/run1/tageditor-mp4__mp4.m4a"
+    },
+    {
+      "profile": "tageditor-flac",
+      "writer_tool": "tageditor",
+      "format": "flac",
+      "ext": ".flac",
+      "filename": "tageditor-flac__flac.flac",
+      "description": "tageditor JS-API multi-value set on FLAC",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 240,
+      "sha256": "46075c74e21971b8794e480556abf6bb70bca39ad14707f437381286a8269fa4",
+      "silence_derived": true,
+      "sha256_run1": "46075c74e21971b8794e480556abf6bb70bca39ad14707f437381286a8269fa4",
+      "sha256_run2": "46075c74e21971b8794e480556abf6bb70bca39ad14707f437381286a8269fa4",
+      "size_run1": 240,
+      "size_run2": 240,
+      "deterministic": true,
+      "path": ".runtime/work/run1/tageditor-flac__flac.flac"
+    },
+    {
+      "profile": "tageditor-opus",
+      "writer_tool": "tageditor",
+      "format": "opus",
+      "ext": ".opus",
+      "filename": "tageditor-opus__opus.opus",
+      "description": "tageditor JS-API multi-value set on Opus",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 493,
+      "sha256": "30bddc60e678871892bde03b8ce909a610b3c5df3a730a9e6f31653e41e0b0d9",
+      "silence_derived": true,
+      "sha256_run1": "30bddc60e678871892bde03b8ce909a610b3c5df3a730a9e6f31653e41e0b0d9",
+      "sha256_run2": "30bddc60e678871892bde03b8ce909a610b3c5df3a730a9e6f31653e41e0b0d9",
+      "size_run1": 493,
+      "size_run2": 493,
+      "deterministic": true,
+      "path": ".runtime/work/run1/tageditor-opus__opus.opus"
+    },
+    {
+      "profile": "eyed3-mp3-v24",
+      "writer_tool": "eyeD3",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "eyed3-mp3-v24__mp3.mp3",
+      "description": "eyeD3 ID3v2.4 with repeated -a/-b/-G flags (last wins)",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1446,
+      "sha256": "51fee3002dea303213e72f4e422a46c21a5f3c31edc4d4e54737cb1418a63a07",
+      "silence_derived": true,
+      "sha256_run1": "51fee3002dea303213e72f4e422a46c21a5f3c31edc4d4e54737cb1418a63a07",
+      "sha256_run2": "51fee3002dea303213e72f4e422a46c21a5f3c31edc4d4e54737cb1418a63a07",
+      "size_run1": 1446,
+      "size_run2": 1446,
+      "deterministic": true,
+      "path": ".runtime/work/run1/eyed3-mp3-v24__mp3.mp3"
+    },
+    {
+      "profile": "eyed3-mp3-v23",
+      "writer_tool": "eyeD3",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "eyed3-mp3-v23__mp3.mp3",
+      "description": "eyeD3 ID3v2.3 with repeated -a/-b/-G flags (last wins)",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 1477,
+      "sha256": "874741b174ad3418b75ce3d663f5c433f41a5c2fdb242d12f3ac5b3b144b2fea",
+      "silence_derived": true,
+      "sha256_run1": "874741b174ad3418b75ce3d663f5c433f41a5c2fdb242d12f3ac5b3b144b2fea",
+      "sha256_run2": "874741b174ad3418b75ce3d663f5c433f41a5c2fdb242d12f3ac5b3b144b2fea",
+      "size_run1": 1477,
+      "size_run2": 1477,
+      "deterministic": true,
+      "path": ".runtime/work/run1/eyed3-mp3-v23__mp3.mp3"
+    },
+    {
+      "profile": "id3v2-mp3",
+      "writer_tool": "id3v2",
+      "format": "mp3",
+      "ext": ".mp3",
+      "filename": "id3v2-mp3__mp3.mp3",
+      "description": "id3v2 CLI with repeated -a / --TPE2 / --TCON flags (last wins)",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 2176,
+      "sha256": "47d08cdc9a9791ff1ecd7e4b70eb326333a340b933cc9b7bf157e0668f7a346c",
+      "silence_derived": true,
+      "sha256_run1": "47d08cdc9a9791ff1ecd7e4b70eb326333a340b933cc9b7bf157e0668f7a346c",
+      "sha256_run2": "47d08cdc9a9791ff1ecd7e4b70eb326333a340b933cc9b7bf157e0668f7a346c",
+      "size_run1": 2176,
+      "size_run2": 2176,
+      "deterministic": true,
+      "path": ".runtime/work/run1/id3v2-mp3__mp3.mp3"
+    },
+    {
+      "profile": "atomicparsley-mp4",
+      "writer_tool": "AtomicParsley",
+      "format": "mp4",
+      "ext": ".m4a",
+      "filename": "atomicparsley-mp4__mp4.m4a",
+      "description": "AtomicParsley with repeated --artist/--albumArtist/--genre (last wins)",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 996,
+      "sha256": "61bf3c57705ce52fce79435ccb17d8be5640eab6a78bf024e338a8594a16badb",
+      "silence_derived": true,
+      "sha256_run1": "61bf3c57705ce52fce79435ccb17d8be5640eab6a78bf024e338a8594a16badb",
+      "sha256_run2": "61bf3c57705ce52fce79435ccb17d8be5640eab6a78bf024e338a8594a16badb",
+      "size_run1": 996,
+      "size_run2": 996,
+      "deterministic": true,
+      "path": ".runtime/work/run1/atomicparsley-mp4__mp4.m4a"
+    },
+    {
+      "profile": "exiftool-mp4",
+      "writer_tool": "exiftool",
+      "format": "mp4",
+      "ext": ".m4a",
+      "filename": "exiftool-mp4__mp4.m4a",
+      "description": "ExifTool -sep '; ' joined Artist/AlbumArtist/Genre on MP4",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 4015,
+      "sha256": "2ec2a09941f3d9e696199e6907ee26a053137f7b9e8631166e847b709854a8db",
+      "silence_derived": true,
+      "sha256_run1": "2ec2a09941f3d9e696199e6907ee26a053137f7b9e8631166e847b709854a8db",
+      "sha256_run2": "2ec2a09941f3d9e696199e6907ee26a053137f7b9e8631166e847b709854a8db",
+      "size_run1": 4015,
+      "size_run2": 4015,
+      "deterministic": true,
+      "path": ".runtime/work/run1/exiftool-mp4__mp4.m4a"
+    },
+    {
+      "profile": "metaflac-flac",
+      "writer_tool": "metaflac",
+      "format": "flac",
+      "ext": ".flac",
+      "filename": "metaflac-flac__flac.flac",
+      "description": "metaflac repeated --set-tag=ARTIST=... on FLAC",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 8310,
+      "sha256": "f9a9fdec31ae6e95f50d53591acde4db7842f7555329a93abd8f0ca38ff8f6f9",
+      "silence_derived": true,
+      "sha256_run1": "f9a9fdec31ae6e95f50d53591acde4db7842f7555329a93abd8f0ca38ff8f6f9",
+      "sha256_run2": "f9a9fdec31ae6e95f50d53591acde4db7842f7555329a93abd8f0ca38ff8f6f9",
+      "size_run1": 8310,
+      "size_run2": 8310,
+      "deterministic": true,
+      "path": ".runtime/work/run1/metaflac-flac__flac.flac"
+    },
+    {
+      "profile": "flac-flac",
+      "writer_tool": "flac",
+      "format": "flac",
+      "ext": ".flac",
+      "filename": "flac-flac__flac.flac",
+      "description": "flac encoder repeated --tag=ARTIST=... on FLAC",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 8465,
+      "sha256": "8b9797368171515dce77838dc9303db78b9ead7727128cfffc3c87c618acf357",
+      "silence_derived": true,
+      "sha256_run1": "8b9797368171515dce77838dc9303db78b9ead7727128cfffc3c87c618acf357",
+      "sha256_run2": "8b9797368171515dce77838dc9303db78b9ead7727128cfffc3c87c618acf357",
+      "size_run1": 8465,
+      "size_run2": 8465,
+      "deterministic": true,
+      "path": ".runtime/work/run1/flac-flac__flac.flac"
+    },
+    {
+      "profile": "opusenc-opus",
+      "writer_tool": "opusenc",
+      "format": "opus",
+      "ext": ".opus",
+      "filename": "opusenc-opus__opus.opus",
+      "description": "opusenc repeated --comment ARTIST=... on Opus",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 912,
+      "sha256": "937413cbaeaca99fdc3148e5ea8b162aae3868fa9f2f6620cb492bd28deb17f4",
+      "silence_derived": true,
+      "sha256_run1": "937413cbaeaca99fdc3148e5ea8b162aae3868fa9f2f6620cb492bd28deb17f4",
+      "sha256_run2": "937413cbaeaca99fdc3148e5ea8b162aae3868fa9f2f6620cb492bd28deb17f4",
+      "size_run1": 912,
+      "size_run2": 912,
+      "deterministic": true,
+      "path": ".runtime/work/run1/opusenc-opus__opus.opus"
+    },
+    {
+      "profile": "opustags-opus",
+      "writer_tool": "opustags",
+      "format": "opus",
+      "ext": ".opus",
+      "filename": "opustags-opus__opus.opus",
+      "description": "opustags repeated -a ARTIST=... on Opus",
+      "intent": {
+        "artist": [
+          "Alpha Artist",
+          "Beta Artist"
+        ],
+        "album_artist": [
+          "Alpha Album",
+          "Beta Album"
+        ],
+        "genre": [
+          "Rock",
+          "Jazz"
+        ]
+      },
+      "size": 493,
+      "sha256": "8c518db724153e96e0f68297c48f3b3ae8e6e79bc090f8934fc41d3077f797aa",
+      "silence_derived": true,
+      "sha256_run1": "8c518db724153e96e0f68297c48f3b3ae8e6e79bc090f8934fc41d3077f797aa",
+      "sha256_run2": "8c518db724153e96e0f68297c48f3b3ae8e6e79bc090f8934fc41d3077f797aa",
+      "size_run1": 493,
+      "size_run2": 493,
+      "deterministic": true,
+      "path": ".runtime/work/run1/opustags-opus__opus.opus"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "project": "manyartists",
+  "gate_version": "v0.1.0",
+  "criteria": [
+    {
+      "id": "S1",
+      "description": "Deterministic silent audio fixtures across MP3, MP4, FLAC, Opus, APE with multi-value artist/album-artist/genre tags across >=40 writer/format combinations",
+      "threshold": ">=40 writer/format combinations; all 5 containers; generated from silence; byte-identical regeneration",
+      "observed": "40 writer/format combinations; formats=ape,flac,mp3,mp4,opus; deterministic=True; silence_derived=True",
+      "passed": true,
+      "details": {
+        "writer_format_combinations": 40,
+        "formats_present": [
+          "ape",
+          "flac",
+          "mp3",
+          "mp4",
+          "opus"
+        ],
+        "deterministic_all": true,
+        "silence_derived_all": true,
+        "silence_wav_sha256": "881c4facb42744aabf4ff7f37d71f296934aa2445473ed9e6336a80ae9852758"
+      }
+    },
+    {
+      "id": "S2",
+      "description": "Runs >=3 real writer/tagger tools and >=3 real reader tools pinned; records read-back values per cell",
+      "threshold": ">=3 real writer tools, >=3 real reader tools, versions recorded, every fixture x supported-reader read has 3 fields and raw output",
+      "observed": "13 writer tools, 8 reader tools; versions_recorded=True; reads=314 expected_reads=314 coverage=True; cells=942",
+      "passed": true,
+      "details": {
+        "writer_tools": [
+          "AtomicParsley",
+          "exiftool",
+          "eyeD3",
+          "ffmpeg",
+          "flac",
+          "id3v2",
+          "kid3-cli",
+          "metaflac",
+          "mutagen",
+          "opusenc",
+          "opustags",
+          "tageditor",
+          "taglib"
+        ],
+        "reader_tools": [
+          "exiftool",
+          "ffprobe",
+          "kid3-cli",
+          "mediainfo",
+          "mutagen",
+          "tageditor",
+          "taglib",
+          "tinytag"
+        ],
+        "missing_versions": [],
+        "reads": 314,
+        "expected_reads": 314,
+        "coverage_complete": true,
+        "cells": 942,
+        "cells_ok": true
+      }
+    },
+    {
+      "id": "S3",
+      "description": "Finds >=8 lossy writer->reader cells spanning >=2 formats and >=2 reader tools; each disagreement has a clean-checkout repro command and repeats 2/2",
+      "threshold": ">=8 lossy cells, >=2 formats, >=2 readers; every lossy cell has repro command verified 2/2",
+      "observed": "589 lossy cells across 5 formats (ape,flac,mp3,mp4,opus) and 8 readers (exiftool,ffprobe,kid3,mediainfo,mutagen,tageditor,taglib,tinytag); verified_2of2=589/589; repro_complete=True",
+      "passed": true,
+      "details": {
+        "lossy_cells": 589,
+        "lossy_formats": [
+          "ape",
+          "flac",
+          "mp3",
+          "mp4",
+          "opus"
+        ],
+        "lossy_readers": [
+          "exiftool",
+          "ffprobe",
+          "kid3",
+          "mediainfo",
+          "mutagen",
+          "tageditor",
+          "taglib",
+          "tinytag"
+        ],
+        "verified_2of2": 589,
+        "lossy_file_matches_matrix": true,
+        "repro_commands_present": true,
+        "repro_complete": true
+      }
+    },
+    {
+      "id": "S4",
+      "description": "`manyartists check` CLI classifies >=1 known lossy pipeline and >=1 compatible pipeline; checked-in matrix/report + tests",
+      "threshold": ">=1 lossy pipeline classified (exit 2), >=1 compatible pipeline classified (exit 0), matrix/report files + tests present",
+      "observed": "lossy=[mutagen-mp3-v24/mp3->ffprobe rc=2]; compatible=[mutagen-flac/flac->mutagen rc=0]; report_files=9/9; tests=39",
+      "passed": true,
+      "details": {
+        "lossy_classified": "mutagen-mp3-v24/mp3->ffprobe rc=2",
+        "compatible_classified": "mutagen-flac/flac->mutagen rc=0",
+        "report_files_present": [
+          "matrix.json",
+          "matrix.csv",
+          "findings.md",
+          "summary.md",
+          "fixtures.json",
+          "lossy.json",
+          "repros.json",
+          "cli-checks.json",
+          "tool-versions.json"
+        ],
+        "test_functions": 39
+      }
+    }
+  ],
+  "kill_criteria": [
+    {
+      "id": "K1",
+      "description": ">=90% of cells agree and/or <8 lossy cells found",
+      "observed": "agreement=0.3747 (353/942); lossy_cells=589",
+      "triggered": false
+    },
+    {
+      "id": "K2",
+      "description": "Fewer than 2 formats have runnable real readers/writers",
+      "observed": "5/5 formats runnable: mp3,mp4,flac,opus,ape",
+      "triggered": false
+    }
+  ],
+  "all_success_passed": true,
+  "kill_triggered": false,
+  "gate_passed": true
+}

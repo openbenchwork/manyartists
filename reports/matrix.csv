@@ -1,0 +1,943 @@
+cell_id,profile,writer_tool,format,field,reader,reader_tool,expected,observed,agree,loss_mode
+mutagen-mp3-v24--mp3--artist--mutagen,mutagen-mp3-v24,mutagen,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp3-v24--mp3--album_artist--mutagen,mutagen-mp3-v24,mutagen,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp3-v24--mp3--genre--mutagen,mutagen-mp3-v24,mutagen,mp3,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp3-v24--mp3--artist--ffprobe,mutagen-mp3-v24,mutagen,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+mutagen-mp3-v24--mp3--album_artist--ffprobe,mutagen-mp3-v24,mutagen,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album,false,first_only
+mutagen-mp3-v24--mp3--genre--ffprobe,mutagen-mp3-v24,mutagen,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Rock,false,first_only
+mutagen-mp3-v24--mp3--artist--exiftool,mutagen-mp3-v24,mutagen,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+mutagen-mp3-v24--mp3--album_artist--exiftool,mutagen-mp3-v24,mutagen,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+mutagen-mp3-v24--mp3--genre--exiftool,mutagen-mp3-v24,mutagen,mp3,genre,exiftool,exiftool,Rock | Jazz,Rock/Jazz,false,joined
+mutagen-mp3-v24--mp3--artist--taglib,mutagen-mp3-v24,mutagen,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp3-v24--mp3--album_artist--taglib,mutagen-mp3-v24,mutagen,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp3-v24--mp3--genre--taglib,mutagen-mp3-v24,mutagen,mp3,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp3-v24--mp3--artist--kid3,mutagen-mp3-v24,mutagen,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp3-v24--mp3--album_artist--kid3,mutagen-mp3-v24,mutagen,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp3-v24--mp3--genre--kid3,mutagen-mp3-v24,mutagen,mp3,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp3-v24--mp3--artist--tinytag,mutagen-mp3-v24,mutagen,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp3-v24--mp3--album_artist--tinytag,mutagen-mp3-v24,mutagen,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp3-v24--mp3--genre--tinytag,mutagen-mp3-v24,mutagen,mp3,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp3-v24--mp3--artist--mediainfo,mutagen-mp3-v24,mutagen,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+mutagen-mp3-v24--mp3--album_artist--mediainfo,mutagen-mp3-v24,mutagen,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album,false,first_only
+mutagen-mp3-v24--mp3--genre--mediainfo,mutagen-mp3-v24,mutagen,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Rock,false,first_only
+mutagen-mp3-v24--mp3--artist--tageditor,mutagen-mp3-v24,mutagen,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp3-v24--mp3--album_artist--tageditor,mutagen-mp3-v24,mutagen,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp3-v24--mp3--genre--tageditor,mutagen-mp3-v24,mutagen,mp3,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp3-v23--mp3--artist--mutagen,mutagen-mp3-v23,mutagen,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+mutagen-mp3-v23--mp3--album_artist--mutagen,mutagen-mp3-v23,mutagen,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+mutagen-mp3-v23--mp3--genre--mutagen,mutagen-mp3-v23,mutagen,mp3,genre,mutagen,mutagen,Rock | Jazz,Rock/Jazz,false,joined
+mutagen-mp3-v23--mp3--artist--ffprobe,mutagen-mp3-v23,mutagen,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+mutagen-mp3-v23--mp3--album_artist--ffprobe,mutagen-mp3-v23,mutagen,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+mutagen-mp3-v23--mp3--genre--ffprobe,mutagen-mp3-v23,mutagen,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Rock/Jazz,false,joined
+mutagen-mp3-v23--mp3--artist--exiftool,mutagen-mp3-v23,mutagen,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+mutagen-mp3-v23--mp3--album_artist--exiftool,mutagen-mp3-v23,mutagen,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+mutagen-mp3-v23--mp3--genre--exiftool,mutagen-mp3-v23,mutagen,mp3,genre,exiftool,exiftool,Rock | Jazz,Rock/Jazz,false,joined
+mutagen-mp3-v23--mp3--artist--taglib,mutagen-mp3-v23,mutagen,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+mutagen-mp3-v23--mp3--album_artist--taglib,mutagen-mp3-v23,mutagen,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+mutagen-mp3-v23--mp3--genre--taglib,mutagen-mp3-v23,mutagen,mp3,genre,taglib,taglib,Rock | Jazz,Rock/Jazz,false,joined
+mutagen-mp3-v23--mp3--artist--kid3,mutagen-mp3-v23,mutagen,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+mutagen-mp3-v23--mp3--album_artist--kid3,mutagen-mp3-v23,mutagen,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+mutagen-mp3-v23--mp3--genre--kid3,mutagen-mp3-v23,mutagen,mp3,genre,kid3,kid3-cli,Rock | Jazz,Rock/Jazz,false,joined
+mutagen-mp3-v23--mp3--artist--tinytag,mutagen-mp3-v23,mutagen,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+mutagen-mp3-v23--mp3--album_artist--tinytag,mutagen-mp3-v23,mutagen,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+mutagen-mp3-v23--mp3--genre--tinytag,mutagen-mp3-v23,mutagen,mp3,genre,tinytag,tinytag,Rock | Jazz,Rock/Jazz,false,joined
+mutagen-mp3-v23--mp3--artist--mediainfo,mutagen-mp3-v23,mutagen,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+mutagen-mp3-v23--mp3--album_artist--mediainfo,mutagen-mp3-v23,mutagen,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+mutagen-mp3-v23--mp3--genre--mediainfo,mutagen-mp3-v23,mutagen,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Rock/Jazz,false,joined
+mutagen-mp3-v23--mp3--artist--tageditor,mutagen-mp3-v23,mutagen,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+mutagen-mp3-v23--mp3--album_artist--tageditor,mutagen-mp3-v23,mutagen,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+mutagen-mp3-v23--mp3--genre--tageditor,mutagen-mp3-v23,mutagen,mp3,genre,tageditor,tageditor,Rock | Jazz,Rock/Jazz,false,joined
+mutagen-mp3-apev2--mp3--artist--mutagen,mutagen-mp3-apev2,mutagen,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp3-apev2--mp3--album_artist--mutagen,mutagen-mp3-apev2,mutagen,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp3-apev2--mp3--genre--mutagen,mutagen-mp3-apev2,mutagen,mp3,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp3-apev2--mp3--artist--ffprobe,mutagen-mp3-apev2,mutagen,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,,false,empty
+mutagen-mp3-apev2--mp3--album_artist--ffprobe,mutagen-mp3-apev2,mutagen,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,,false,empty
+mutagen-mp3-apev2--mp3--genre--ffprobe,mutagen-mp3-apev2,mutagen,mp3,genre,ffprobe,ffprobe,Rock | Jazz,,false,empty
+mutagen-mp3-apev2--mp3--artist--exiftool,mutagen-mp3-apev2,mutagen,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha ArtistBeta Artist,false,joined
+mutagen-mp3-apev2--mp3--album_artist--exiftool,mutagen-mp3-apev2,mutagen,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha AlbumBeta Album,false,joined
+mutagen-mp3-apev2--mp3--genre--exiftool,mutagen-mp3-apev2,mutagen,mp3,genre,exiftool,exiftool,Rock | Jazz,RockJazz,false,joined
+mutagen-mp3-apev2--mp3--artist--taglib,mutagen-mp3-apev2,mutagen,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp3-apev2--mp3--album_artist--taglib,mutagen-mp3-apev2,mutagen,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp3-apev2--mp3--genre--taglib,mutagen-mp3-apev2,mutagen,mp3,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp3-apev2--mp3--artist--kid3,mutagen-mp3-apev2,mutagen,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp3-apev2--mp3--album_artist--kid3,mutagen-mp3-apev2,mutagen,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp3-apev2--mp3--genre--kid3,mutagen-mp3-apev2,mutagen,mp3,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp3-apev2--mp3--artist--tinytag,mutagen-mp3-apev2,mutagen,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,,false,empty
+mutagen-mp3-apev2--mp3--album_artist--tinytag,mutagen-mp3-apev2,mutagen,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,,false,empty
+mutagen-mp3-apev2--mp3--genre--tinytag,mutagen-mp3-apev2,mutagen,mp3,genre,tinytag,tinytag,Rock | Jazz,,false,empty
+mutagen-mp3-apev2--mp3--artist--mediainfo,mutagen-mp3-apev2,mutagen,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+mutagen-mp3-apev2--mp3--album_artist--mediainfo,mutagen-mp3-apev2,mutagen,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album,false,first_only
+mutagen-mp3-apev2--mp3--genre--mediainfo,mutagen-mp3-apev2,mutagen,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Rock,false,first_only
+mutagen-mp3-apev2--mp3--artist--tageditor,mutagen-mp3-apev2,mutagen,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,,false,empty
+mutagen-mp3-apev2--mp3--album_artist--tageditor,mutagen-mp3-apev2,mutagen,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,,false,empty
+mutagen-mp3-apev2--mp3--genre--tageditor,mutagen-mp3-apev2,mutagen,mp3,genre,tageditor,tageditor,Rock | Jazz,,false,empty
+mutagen-mp4--mp4--artist--mutagen,mutagen-mp4,mutagen,mp4,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp4--mp4--album_artist--mutagen,mutagen-mp4,mutagen,mp4,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp4--mp4--genre--mutagen,mutagen-mp4,mutagen,mp4,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp4--mp4--artist--ffprobe,mutagen-mp4,mutagen,mp4,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+mutagen-mp4--mp4--album_artist--ffprobe,mutagen-mp4,mutagen,mp4,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album,false,first_only
+mutagen-mp4--mp4--genre--ffprobe,mutagen-mp4,mutagen,mp4,genre,ffprobe,ffprobe,Rock | Jazz,Rock,false,first_only
+mutagen-mp4--mp4--artist--exiftool,mutagen-mp4,mutagen,mp4,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp4--mp4--album_artist--exiftool,mutagen-mp4,mutagen,mp4,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp4--mp4--genre--exiftool,mutagen-mp4,mutagen,mp4,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp4--mp4--artist--taglib,mutagen-mp4,mutagen,mp4,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp4--mp4--album_artist--taglib,mutagen-mp4,mutagen,mp4,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp4--mp4--genre--taglib,mutagen-mp4,mutagen,mp4,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp4--mp4--artist--kid3,mutagen-mp4,mutagen,mp4,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp4--mp4--album_artist--kid3,mutagen-mp4,mutagen,mp4,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp4--mp4--genre--kid3,mutagen-mp4,mutagen,mp4,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp4--mp4--artist--tinytag,mutagen-mp4,mutagen,mp4,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp4--mp4--album_artist--tinytag,mutagen-mp4,mutagen,mp4,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp4--mp4--genre--tinytag,mutagen-mp4,mutagen,mp4,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-mp4--mp4--artist--mediainfo,mutagen-mp4,mutagen,mp4,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+mutagen-mp4--mp4--album_artist--mediainfo,mutagen-mp4,mutagen,mp4,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+mutagen-mp4--mp4--genre--mediainfo,mutagen-mp4,mutagen,mp4,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+mutagen-mp4--mp4--artist--tageditor,mutagen-mp4,mutagen,mp4,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-mp4--mp4--album_artist--tageditor,mutagen-mp4,mutagen,mp4,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-mp4--mp4--genre--tageditor,mutagen-mp4,mutagen,mp4,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-flac--flac--artist--mutagen,mutagen-flac,mutagen,flac,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-flac--flac--album_artist--mutagen,mutagen-flac,mutagen,flac,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-flac--flac--genre--mutagen,mutagen-flac,mutagen,flac,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-flac--flac--artist--ffprobe,mutagen-flac,mutagen,flac,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist;Beta Artist,false,joined
+mutagen-flac--flac--album_artist--ffprobe,mutagen-flac,mutagen,flac,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album;Beta Album,false,joined
+mutagen-flac--flac--genre--ffprobe,mutagen-flac,mutagen,flac,genre,ffprobe,ffprobe,Rock | Jazz,Rock;Jazz,false,joined
+mutagen-flac--flac--artist--exiftool,mutagen-flac,mutagen,flac,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-flac--flac--album_artist--exiftool,mutagen-flac,mutagen,flac,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-flac--flac--genre--exiftool,mutagen-flac,mutagen,flac,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-flac--flac--artist--taglib,mutagen-flac,mutagen,flac,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-flac--flac--album_artist--taglib,mutagen-flac,mutagen,flac,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-flac--flac--genre--taglib,mutagen-flac,mutagen,flac,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-flac--flac--artist--kid3,mutagen-flac,mutagen,flac,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+mutagen-flac--flac--album_artist--kid3,mutagen-flac,mutagen,flac,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album,false,first_only
+mutagen-flac--flac--genre--kid3,mutagen-flac,mutagen,flac,genre,kid3,kid3-cli,Rock | Jazz,Rock,false,first_only
+mutagen-flac--flac--artist--tinytag,mutagen-flac,mutagen,flac,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-flac--flac--album_artist--tinytag,mutagen-flac,mutagen,flac,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-flac--flac--genre--tinytag,mutagen-flac,mutagen,flac,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-flac--flac--artist--mediainfo,mutagen-flac,mutagen,flac,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+mutagen-flac--flac--album_artist--mediainfo,mutagen-flac,mutagen,flac,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+mutagen-flac--flac--genre--mediainfo,mutagen-flac,mutagen,flac,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+mutagen-flac--flac--artist--tageditor,mutagen-flac,mutagen,flac,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-flac--flac--album_artist--tageditor,mutagen-flac,mutagen,flac,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-flac--flac--genre--tageditor,mutagen-flac,mutagen,flac,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-opus--opus--artist--mutagen,mutagen-opus,mutagen,opus,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-opus--opus--album_artist--mutagen,mutagen-opus,mutagen,opus,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-opus--opus--genre--mutagen,mutagen-opus,mutagen,opus,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-opus--opus--artist--ffprobe,mutagen-opus,mutagen,opus,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist;Beta Artist,false,joined
+mutagen-opus--opus--album_artist--ffprobe,mutagen-opus,mutagen,opus,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album;Beta Album,false,joined
+mutagen-opus--opus--genre--ffprobe,mutagen-opus,mutagen,opus,genre,ffprobe,ffprobe,Rock | Jazz,Rock;Jazz,false,joined
+mutagen-opus--opus--artist--exiftool,mutagen-opus,mutagen,opus,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-opus--opus--album_artist--exiftool,mutagen-opus,mutagen,opus,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-opus--opus--genre--exiftool,mutagen-opus,mutagen,opus,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-opus--opus--artist--taglib,mutagen-opus,mutagen,opus,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-opus--opus--album_artist--taglib,mutagen-opus,mutagen,opus,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-opus--opus--genre--taglib,mutagen-opus,mutagen,opus,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-opus--opus--artist--kid3,mutagen-opus,mutagen,opus,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+mutagen-opus--opus--album_artist--kid3,mutagen-opus,mutagen,opus,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album,false,first_only
+mutagen-opus--opus--genre--kid3,mutagen-opus,mutagen,opus,genre,kid3,kid3-cli,Rock | Jazz,Rock,false,first_only
+mutagen-opus--opus--artist--tinytag,mutagen-opus,mutagen,opus,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-opus--opus--album_artist--tinytag,mutagen-opus,mutagen,opus,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-opus--opus--genre--tinytag,mutagen-opus,mutagen,opus,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-opus--opus--artist--mediainfo,mutagen-opus,mutagen,opus,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+mutagen-opus--opus--album_artist--mediainfo,mutagen-opus,mutagen,opus,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+mutagen-opus--opus--genre--mediainfo,mutagen-opus,mutagen,opus,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+mutagen-opus--opus--artist--tageditor,mutagen-opus,mutagen,opus,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-opus--opus--album_artist--tageditor,mutagen-opus,mutagen,opus,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-opus--opus--genre--tageditor,mutagen-opus,mutagen,opus,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-ape--ape--artist--mutagen,mutagen-ape,mutagen,ape,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-ape--ape--album_artist--mutagen,mutagen-ape,mutagen,ape,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-ape--ape--genre--mutagen,mutagen-ape,mutagen,ape,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-ape--ape--artist--ffprobe,mutagen-ape,mutagen,ape,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+mutagen-ape--ape--album_artist--ffprobe,mutagen-ape,mutagen,ape,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album,false,first_only
+mutagen-ape--ape--genre--ffprobe,mutagen-ape,mutagen,ape,genre,ffprobe,ffprobe,Rock | Jazz,Rock,false,first_only
+mutagen-ape--ape--artist--exiftool,mutagen-ape,mutagen,ape,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha ArtistBeta Artist,false,joined
+mutagen-ape--ape--album_artist--exiftool,mutagen-ape,mutagen,ape,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha AlbumBeta Album,false,joined
+mutagen-ape--ape--genre--exiftool,mutagen-ape,mutagen,ape,genre,exiftool,exiftool,Rock | Jazz,RockJazz,false,joined
+mutagen-ape--ape--artist--taglib,mutagen-ape,mutagen,ape,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-ape--ape--album_artist--taglib,mutagen-ape,mutagen,ape,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-ape--ape--genre--taglib,mutagen-ape,mutagen,ape,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-ape--ape--artist--kid3,mutagen-ape,mutagen,ape,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+mutagen-ape--ape--album_artist--kid3,mutagen-ape,mutagen,ape,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+mutagen-ape--ape--genre--kid3,mutagen-ape,mutagen,ape,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+mutagen-ape--ape--artist--mediainfo,mutagen-ape,mutagen,ape,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+mutagen-ape--ape--album_artist--mediainfo,mutagen-ape,mutagen,ape,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album,false,first_only
+mutagen-ape--ape--genre--mediainfo,mutagen-ape,mutagen,ape,genre,mediainfo,mediainfo,Rock | Jazz,Rock,false,first_only
+taglib-mp3-v24--mp3--artist--mutagen,taglib-mp3-v24,taglib,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp3-v24--mp3--album_artist--mutagen,taglib-mp3-v24,taglib,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp3-v24--mp3--genre--mutagen,taglib-mp3-v24,taglib,mp3,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp3-v24--mp3--artist--ffprobe,taglib-mp3-v24,taglib,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+taglib-mp3-v24--mp3--album_artist--ffprobe,taglib-mp3-v24,taglib,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album,false,first_only
+taglib-mp3-v24--mp3--genre--ffprobe,taglib-mp3-v24,taglib,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Rock,false,first_only
+taglib-mp3-v24--mp3--artist--exiftool,taglib-mp3-v24,taglib,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+taglib-mp3-v24--mp3--album_artist--exiftool,taglib-mp3-v24,taglib,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+taglib-mp3-v24--mp3--genre--exiftool,taglib-mp3-v24,taglib,mp3,genre,exiftool,exiftool,Rock | Jazz,Rock/Jazz,false,joined
+taglib-mp3-v24--mp3--artist--taglib,taglib-mp3-v24,taglib,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp3-v24--mp3--album_artist--taglib,taglib-mp3-v24,taglib,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp3-v24--mp3--genre--taglib,taglib-mp3-v24,taglib,mp3,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp3-v24--mp3--artist--kid3,taglib-mp3-v24,taglib,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp3-v24--mp3--album_artist--kid3,taglib-mp3-v24,taglib,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp3-v24--mp3--genre--kid3,taglib-mp3-v24,taglib,mp3,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp3-v24--mp3--artist--tinytag,taglib-mp3-v24,taglib,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp3-v24--mp3--album_artist--tinytag,taglib-mp3-v24,taglib,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp3-v24--mp3--genre--tinytag,taglib-mp3-v24,taglib,mp3,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp3-v24--mp3--artist--mediainfo,taglib-mp3-v24,taglib,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+taglib-mp3-v24--mp3--album_artist--mediainfo,taglib-mp3-v24,taglib,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album,false,first_only
+taglib-mp3-v24--mp3--genre--mediainfo,taglib-mp3-v24,taglib,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Rock,false,first_only
+taglib-mp3-v24--mp3--artist--tageditor,taglib-mp3-v24,taglib,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp3-v24--mp3--album_artist--tageditor,taglib-mp3-v24,taglib,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp3-v24--mp3--genre--tageditor,taglib-mp3-v24,taglib,mp3,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp3-v23--mp3--artist--mutagen,taglib-mp3-v23,taglib,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp3-v23--mp3--album_artist--mutagen,taglib-mp3-v23,taglib,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp3-v23--mp3--genre--mutagen,taglib-mp3-v23,taglib,mp3,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp3-v23--mp3--artist--ffprobe,taglib-mp3-v23,taglib,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+taglib-mp3-v23--mp3--album_artist--ffprobe,taglib-mp3-v23,taglib,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album,false,first_only
+taglib-mp3-v23--mp3--genre--ffprobe,taglib-mp3-v23,taglib,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Rock,false,first_only
+taglib-mp3-v23--mp3--artist--exiftool,taglib-mp3-v23,taglib,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+taglib-mp3-v23--mp3--album_artist--exiftool,taglib-mp3-v23,taglib,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+taglib-mp3-v23--mp3--genre--exiftool,taglib-mp3-v23,taglib,mp3,genre,exiftool,exiftool,Rock | Jazz,(Rock)(Jazz),false,joined
+taglib-mp3-v23--mp3--artist--taglib,taglib-mp3-v23,taglib,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp3-v23--mp3--album_artist--taglib,taglib-mp3-v23,taglib,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp3-v23--mp3--genre--taglib,taglib-mp3-v23,taglib,mp3,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp3-v23--mp3--artist--kid3,taglib-mp3-v23,taglib,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp3-v23--mp3--album_artist--kid3,taglib-mp3-v23,taglib,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp3-v23--mp3--genre--kid3,taglib-mp3-v23,taglib,mp3,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp3-v23--mp3--artist--tinytag,taglib-mp3-v23,taglib,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp3-v23--mp3--album_artist--tinytag,taglib-mp3-v23,taglib,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp3-v23--mp3--genre--tinytag,taglib-mp3-v23,taglib,mp3,genre,tinytag,tinytag,Rock | Jazz,Rock,false,first_only
+taglib-mp3-v23--mp3--artist--mediainfo,taglib-mp3-v23,taglib,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+taglib-mp3-v23--mp3--album_artist--mediainfo,taglib-mp3-v23,taglib,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album,false,first_only
+taglib-mp3-v23--mp3--genre--mediainfo,taglib-mp3-v23,taglib,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Rock,false,first_only
+taglib-mp3-v23--mp3--artist--tageditor,taglib-mp3-v23,taglib,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp3-v23--mp3--album_artist--tageditor,taglib-mp3-v23,taglib,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp3-v23--mp3--genre--tageditor,taglib-mp3-v23,taglib,mp3,genre,tageditor,tageditor,Rock | Jazz,Rock,false,first_only
+taglib-mp4--mp4--artist--mutagen,taglib-mp4,taglib,mp4,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp4--mp4--album_artist--mutagen,taglib-mp4,taglib,mp4,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp4--mp4--genre--mutagen,taglib-mp4,taglib,mp4,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp4--mp4--artist--ffprobe,taglib-mp4,taglib,mp4,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+taglib-mp4--mp4--album_artist--ffprobe,taglib-mp4,taglib,mp4,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album,false,first_only
+taglib-mp4--mp4--genre--ffprobe,taglib-mp4,taglib,mp4,genre,ffprobe,ffprobe,Rock | Jazz,Rock,false,first_only
+taglib-mp4--mp4--artist--exiftool,taglib-mp4,taglib,mp4,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp4--mp4--album_artist--exiftool,taglib-mp4,taglib,mp4,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp4--mp4--genre--exiftool,taglib-mp4,taglib,mp4,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp4--mp4--artist--taglib,taglib-mp4,taglib,mp4,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp4--mp4--album_artist--taglib,taglib-mp4,taglib,mp4,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp4--mp4--genre--taglib,taglib-mp4,taglib,mp4,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp4--mp4--artist--kid3,taglib-mp4,taglib,mp4,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp4--mp4--album_artist--kid3,taglib-mp4,taglib,mp4,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp4--mp4--genre--kid3,taglib-mp4,taglib,mp4,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp4--mp4--artist--tinytag,taglib-mp4,taglib,mp4,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp4--mp4--album_artist--tinytag,taglib-mp4,taglib,mp4,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp4--mp4--genre--tinytag,taglib-mp4,taglib,mp4,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+taglib-mp4--mp4--artist--mediainfo,taglib-mp4,taglib,mp4,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+taglib-mp4--mp4--album_artist--mediainfo,taglib-mp4,taglib,mp4,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+taglib-mp4--mp4--genre--mediainfo,taglib-mp4,taglib,mp4,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+taglib-mp4--mp4--artist--tageditor,taglib-mp4,taglib,mp4,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-mp4--mp4--album_artist--tageditor,taglib-mp4,taglib,mp4,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-mp4--mp4--genre--tageditor,taglib-mp4,taglib,mp4,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+taglib-flac--flac--artist--mutagen,taglib-flac,taglib,flac,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-flac--flac--album_artist--mutagen,taglib-flac,taglib,flac,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-flac--flac--genre--mutagen,taglib-flac,taglib,flac,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+taglib-flac--flac--artist--ffprobe,taglib-flac,taglib,flac,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist;Beta Artist,false,joined
+taglib-flac--flac--album_artist--ffprobe,taglib-flac,taglib,flac,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album;Beta Album,false,joined
+taglib-flac--flac--genre--ffprobe,taglib-flac,taglib,flac,genre,ffprobe,ffprobe,Rock | Jazz,Rock;Jazz,false,joined
+taglib-flac--flac--artist--exiftool,taglib-flac,taglib,flac,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-flac--flac--album_artist--exiftool,taglib-flac,taglib,flac,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-flac--flac--genre--exiftool,taglib-flac,taglib,flac,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+taglib-flac--flac--artist--taglib,taglib-flac,taglib,flac,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-flac--flac--album_artist--taglib,taglib-flac,taglib,flac,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-flac--flac--genre--taglib,taglib-flac,taglib,flac,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+taglib-flac--flac--artist--kid3,taglib-flac,taglib,flac,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+taglib-flac--flac--album_artist--kid3,taglib-flac,taglib,flac,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album,false,first_only
+taglib-flac--flac--genre--kid3,taglib-flac,taglib,flac,genre,kid3,kid3-cli,Rock | Jazz,Rock,false,first_only
+taglib-flac--flac--artist--tinytag,taglib-flac,taglib,flac,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-flac--flac--album_artist--tinytag,taglib-flac,taglib,flac,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-flac--flac--genre--tinytag,taglib-flac,taglib,flac,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+taglib-flac--flac--artist--mediainfo,taglib-flac,taglib,flac,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+taglib-flac--flac--album_artist--mediainfo,taglib-flac,taglib,flac,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+taglib-flac--flac--genre--mediainfo,taglib-flac,taglib,flac,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+taglib-flac--flac--artist--tageditor,taglib-flac,taglib,flac,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-flac--flac--album_artist--tageditor,taglib-flac,taglib,flac,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-flac--flac--genre--tageditor,taglib-flac,taglib,flac,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+taglib-opus--opus--artist--mutagen,taglib-opus,taglib,opus,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-opus--opus--album_artist--mutagen,taglib-opus,taglib,opus,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-opus--opus--genre--mutagen,taglib-opus,taglib,opus,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+taglib-opus--opus--artist--ffprobe,taglib-opus,taglib,opus,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist;Beta Artist,false,joined
+taglib-opus--opus--album_artist--ffprobe,taglib-opus,taglib,opus,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album;Beta Album,false,joined
+taglib-opus--opus--genre--ffprobe,taglib-opus,taglib,opus,genre,ffprobe,ffprobe,Rock | Jazz,Rock;Jazz,false,joined
+taglib-opus--opus--artist--exiftool,taglib-opus,taglib,opus,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-opus--opus--album_artist--exiftool,taglib-opus,taglib,opus,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-opus--opus--genre--exiftool,taglib-opus,taglib,opus,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+taglib-opus--opus--artist--taglib,taglib-opus,taglib,opus,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-opus--opus--album_artist--taglib,taglib-opus,taglib,opus,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-opus--opus--genre--taglib,taglib-opus,taglib,opus,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+taglib-opus--opus--artist--kid3,taglib-opus,taglib,opus,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+taglib-opus--opus--album_artist--kid3,taglib-opus,taglib,opus,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album,false,first_only
+taglib-opus--opus--genre--kid3,taglib-opus,taglib,opus,genre,kid3,kid3-cli,Rock | Jazz,Rock,false,first_only
+taglib-opus--opus--artist--tinytag,taglib-opus,taglib,opus,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-opus--opus--album_artist--tinytag,taglib-opus,taglib,opus,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-opus--opus--genre--tinytag,taglib-opus,taglib,opus,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+taglib-opus--opus--artist--mediainfo,taglib-opus,taglib,opus,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+taglib-opus--opus--album_artist--mediainfo,taglib-opus,taglib,opus,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+taglib-opus--opus--genre--mediainfo,taglib-opus,taglib,opus,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+taglib-opus--opus--artist--tageditor,taglib-opus,taglib,opus,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-opus--opus--album_artist--tageditor,taglib-opus,taglib,opus,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-opus--opus--genre--tageditor,taglib-opus,taglib,opus,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+taglib-ape--ape--artist--mutagen,taglib-ape,taglib,ape,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-ape--ape--album_artist--mutagen,taglib-ape,taglib,ape,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-ape--ape--genre--mutagen,taglib-ape,taglib,ape,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+taglib-ape--ape--artist--ffprobe,taglib-ape,taglib,ape,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+taglib-ape--ape--album_artist--ffprobe,taglib-ape,taglib,ape,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album,false,first_only
+taglib-ape--ape--genre--ffprobe,taglib-ape,taglib,ape,genre,ffprobe,ffprobe,Rock | Jazz,Rock,false,first_only
+taglib-ape--ape--artist--exiftool,taglib-ape,taglib,ape,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha ArtistBeta Artist,false,joined
+taglib-ape--ape--album_artist--exiftool,taglib-ape,taglib,ape,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha AlbumBeta Album,false,joined
+taglib-ape--ape--genre--exiftool,taglib-ape,taglib,ape,genre,exiftool,exiftool,Rock | Jazz,RockJazz,false,joined
+taglib-ape--ape--artist--taglib,taglib-ape,taglib,ape,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-ape--ape--album_artist--taglib,taglib-ape,taglib,ape,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-ape--ape--genre--taglib,taglib-ape,taglib,ape,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+taglib-ape--ape--artist--kid3,taglib-ape,taglib,ape,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+taglib-ape--ape--album_artist--kid3,taglib-ape,taglib,ape,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+taglib-ape--ape--genre--kid3,taglib-ape,taglib,ape,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+taglib-ape--ape--artist--mediainfo,taglib-ape,taglib,ape,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+taglib-ape--ape--album_artist--mediainfo,taglib-ape,taglib,ape,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album,false,first_only
+taglib-ape--ape--genre--mediainfo,taglib-ape,taglib,ape,genre,mediainfo,mediainfo,Rock | Jazz,Rock,false,first_only
+kid3-mp3--mp3--artist--mutagen,kid3-mp3,kid3-cli,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp3--mp3--album_artist--mutagen,kid3-mp3,kid3-cli,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp3--mp3--genre--mutagen,kid3-mp3,kid3-cli,mp3,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+kid3-mp3--mp3--artist--ffprobe,kid3-mp3,kid3-cli,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+kid3-mp3--mp3--album_artist--ffprobe,kid3-mp3,kid3-cli,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album,false,first_only
+kid3-mp3--mp3--genre--ffprobe,kid3-mp3,kid3-cli,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Rock,false,first_only
+kid3-mp3--mp3--artist--exiftool,kid3-mp3,kid3-cli,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+kid3-mp3--mp3--album_artist--exiftool,kid3-mp3,kid3-cli,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+kid3-mp3--mp3--genre--exiftool,kid3-mp3,kid3-cli,mp3,genre,exiftool,exiftool,Rock | Jazz,(Rock)(Jazz),false,joined
+kid3-mp3--mp3--artist--taglib,kid3-mp3,kid3-cli,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp3--mp3--album_artist--taglib,kid3-mp3,kid3-cli,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp3--mp3--genre--taglib,kid3-mp3,kid3-cli,mp3,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+kid3-mp3--mp3--artist--kid3,kid3-mp3,kid3-cli,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp3--mp3--album_artist--kid3,kid3-mp3,kid3-cli,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp3--mp3--genre--kid3,kid3-mp3,kid3-cli,mp3,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+kid3-mp3--mp3--artist--tinytag,kid3-mp3,kid3-cli,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp3--mp3--album_artist--tinytag,kid3-mp3,kid3-cli,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp3--mp3--genre--tinytag,kid3-mp3,kid3-cli,mp3,genre,tinytag,tinytag,Rock | Jazz,Rock,false,first_only
+kid3-mp3--mp3--artist--mediainfo,kid3-mp3,kid3-cli,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+kid3-mp3--mp3--album_artist--mediainfo,kid3-mp3,kid3-cli,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album,false,first_only
+kid3-mp3--mp3--genre--mediainfo,kid3-mp3,kid3-cli,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Rock,false,first_only
+kid3-mp3--mp3--artist--tageditor,kid3-mp3,kid3-cli,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp3--mp3--album_artist--tageditor,kid3-mp3,kid3-cli,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp3--mp3--genre--tageditor,kid3-mp3,kid3-cli,mp3,genre,tageditor,tageditor,Rock | Jazz,Rock,false,first_only
+kid3-mp3-apev2--mp3--artist--mutagen,kid3-mp3-apev2,kid3-cli,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp3-apev2--mp3--album_artist--mutagen,kid3-mp3-apev2,kid3-cli,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp3-apev2--mp3--genre--mutagen,kid3-mp3-apev2,kid3-cli,mp3,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+kid3-mp3-apev2--mp3--artist--ffprobe,kid3-mp3-apev2,kid3-cli,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,,false,empty
+kid3-mp3-apev2--mp3--album_artist--ffprobe,kid3-mp3-apev2,kid3-cli,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,,false,empty
+kid3-mp3-apev2--mp3--genre--ffprobe,kid3-mp3-apev2,kid3-cli,mp3,genre,ffprobe,ffprobe,Rock | Jazz,,false,empty
+kid3-mp3-apev2--mp3--artist--exiftool,kid3-mp3-apev2,kid3-cli,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha ArtistBeta Artist,false,joined
+kid3-mp3-apev2--mp3--album_artist--exiftool,kid3-mp3-apev2,kid3-cli,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha AlbumBeta Album,false,joined
+kid3-mp3-apev2--mp3--genre--exiftool,kid3-mp3-apev2,kid3-cli,mp3,genre,exiftool,exiftool,Rock | Jazz,RockJazz,false,joined
+kid3-mp3-apev2--mp3--artist--taglib,kid3-mp3-apev2,kid3-cli,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp3-apev2--mp3--album_artist--taglib,kid3-mp3-apev2,kid3-cli,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp3-apev2--mp3--genre--taglib,kid3-mp3-apev2,kid3-cli,mp3,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+kid3-mp3-apev2--mp3--artist--kid3,kid3-mp3-apev2,kid3-cli,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp3-apev2--mp3--album_artist--kid3,kid3-mp3-apev2,kid3-cli,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp3-apev2--mp3--genre--kid3,kid3-mp3-apev2,kid3-cli,mp3,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+kid3-mp3-apev2--mp3--artist--tinytag,kid3-mp3-apev2,kid3-cli,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,,false,empty
+kid3-mp3-apev2--mp3--album_artist--tinytag,kid3-mp3-apev2,kid3-cli,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,,false,empty
+kid3-mp3-apev2--mp3--genre--tinytag,kid3-mp3-apev2,kid3-cli,mp3,genre,tinytag,tinytag,Rock | Jazz,,false,empty
+kid3-mp3-apev2--mp3--artist--mediainfo,kid3-mp3-apev2,kid3-cli,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+kid3-mp3-apev2--mp3--album_artist--mediainfo,kid3-mp3-apev2,kid3-cli,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,,false,empty
+kid3-mp3-apev2--mp3--genre--mediainfo,kid3-mp3-apev2,kid3-cli,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Rock,false,first_only
+kid3-mp3-apev2--mp3--artist--tageditor,kid3-mp3-apev2,kid3-cli,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,,false,empty
+kid3-mp3-apev2--mp3--album_artist--tageditor,kid3-mp3-apev2,kid3-cli,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,,false,empty
+kid3-mp3-apev2--mp3--genre--tageditor,kid3-mp3-apev2,kid3-cli,mp3,genre,tageditor,tageditor,Rock | Jazz,,false,empty
+kid3-mp4--mp4--artist--mutagen,kid3-mp4,kid3-cli,mp4,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp4--mp4--album_artist--mutagen,kid3-mp4,kid3-cli,mp4,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp4--mp4--genre--mutagen,kid3-mp4,kid3-cli,mp4,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+kid3-mp4--mp4--artist--ffprobe,kid3-mp4,kid3-cli,mp4,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+kid3-mp4--mp4--album_artist--ffprobe,kid3-mp4,kid3-cli,mp4,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album,false,first_only
+kid3-mp4--mp4--genre--ffprobe,kid3-mp4,kid3-cli,mp4,genre,ffprobe,ffprobe,Rock | Jazz,Rock,false,first_only
+kid3-mp4--mp4--artist--exiftool,kid3-mp4,kid3-cli,mp4,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp4--mp4--album_artist--exiftool,kid3-mp4,kid3-cli,mp4,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp4--mp4--genre--exiftool,kid3-mp4,kid3-cli,mp4,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+kid3-mp4--mp4--artist--taglib,kid3-mp4,kid3-cli,mp4,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp4--mp4--album_artist--taglib,kid3-mp4,kid3-cli,mp4,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp4--mp4--genre--taglib,kid3-mp4,kid3-cli,mp4,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+kid3-mp4--mp4--artist--kid3,kid3-mp4,kid3-cli,mp4,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp4--mp4--album_artist--kid3,kid3-mp4,kid3-cli,mp4,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp4--mp4--genre--kid3,kid3-mp4,kid3-cli,mp4,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+kid3-mp4--mp4--artist--tinytag,kid3-mp4,kid3-cli,mp4,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp4--mp4--album_artist--tinytag,kid3-mp4,kid3-cli,mp4,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp4--mp4--genre--tinytag,kid3-mp4,kid3-cli,mp4,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+kid3-mp4--mp4--artist--mediainfo,kid3-mp4,kid3-cli,mp4,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+kid3-mp4--mp4--album_artist--mediainfo,kid3-mp4,kid3-cli,mp4,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+kid3-mp4--mp4--genre--mediainfo,kid3-mp4,kid3-cli,mp4,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+kid3-mp4--mp4--artist--tageditor,kid3-mp4,kid3-cli,mp4,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-mp4--mp4--album_artist--tageditor,kid3-mp4,kid3-cli,mp4,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-mp4--mp4--genre--tageditor,kid3-mp4,kid3-cli,mp4,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+kid3-flac--flac--artist--mutagen,kid3-flac,kid3-cli,flac,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-flac--flac--album_artist--mutagen,kid3-flac,kid3-cli,flac,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-flac--flac--genre--mutagen,kid3-flac,kid3-cli,flac,genre,mutagen,mutagen,Rock | Jazz,Rock|Jazz,false,joined
+kid3-flac--flac--artist--ffprobe,kid3-flac,kid3-cli,flac,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-flac--flac--album_artist--ffprobe,kid3-flac,kid3-cli,flac,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-flac--flac--genre--ffprobe,kid3-flac,kid3-cli,flac,genre,ffprobe,ffprobe,Rock | Jazz,Rock|Jazz,false,joined
+kid3-flac--flac--artist--exiftool,kid3-flac,kid3-cli,flac,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-flac--flac--album_artist--exiftool,kid3-flac,kid3-cli,flac,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-flac--flac--genre--exiftool,kid3-flac,kid3-cli,flac,genre,exiftool,exiftool,Rock | Jazz,Rock|Jazz,false,joined
+kid3-flac--flac--artist--taglib,kid3-flac,kid3-cli,flac,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-flac--flac--album_artist--taglib,kid3-flac,kid3-cli,flac,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-flac--flac--genre--taglib,kid3-flac,kid3-cli,flac,genre,taglib,taglib,Rock | Jazz,Rock|Jazz,false,joined
+kid3-flac--flac--artist--kid3,kid3-flac,kid3-cli,flac,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-flac--flac--album_artist--kid3,kid3-flac,kid3-cli,flac,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-flac--flac--genre--kid3,kid3-flac,kid3-cli,flac,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+kid3-flac--flac--artist--tinytag,kid3-flac,kid3-cli,flac,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-flac--flac--album_artist--tinytag,kid3-flac,kid3-cli,flac,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-flac--flac--genre--tinytag,kid3-flac,kid3-cli,flac,genre,tinytag,tinytag,Rock | Jazz,Rock|Jazz,false,joined
+kid3-flac--flac--artist--mediainfo,kid3-flac,kid3-cli,flac,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-flac--flac--album_artist--mediainfo,kid3-flac,kid3-cli,flac,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-flac--flac--genre--mediainfo,kid3-flac,kid3-cli,flac,genre,mediainfo,mediainfo,Rock | Jazz,Rock|Jazz,false,joined
+kid3-flac--flac--artist--tageditor,kid3-flac,kid3-cli,flac,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-flac--flac--album_artist--tageditor,kid3-flac,kid3-cli,flac,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-flac--flac--genre--tageditor,kid3-flac,kid3-cli,flac,genre,tageditor,tageditor,Rock | Jazz,Rock|Jazz,false,joined
+kid3-opus--opus--artist--mutagen,kid3-opus,kid3-cli,opus,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-opus--opus--album_artist--mutagen,kid3-opus,kid3-cli,opus,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-opus--opus--genre--mutagen,kid3-opus,kid3-cli,opus,genre,mutagen,mutagen,Rock | Jazz,Rock|Jazz,false,joined
+kid3-opus--opus--artist--ffprobe,kid3-opus,kid3-cli,opus,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-opus--opus--album_artist--ffprobe,kid3-opus,kid3-cli,opus,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-opus--opus--genre--ffprobe,kid3-opus,kid3-cli,opus,genre,ffprobe,ffprobe,Rock | Jazz,Rock|Jazz,false,joined
+kid3-opus--opus--artist--exiftool,kid3-opus,kid3-cli,opus,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-opus--opus--album_artist--exiftool,kid3-opus,kid3-cli,opus,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-opus--opus--genre--exiftool,kid3-opus,kid3-cli,opus,genre,exiftool,exiftool,Rock | Jazz,Rock|Jazz,false,joined
+kid3-opus--opus--artist--taglib,kid3-opus,kid3-cli,opus,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-opus--opus--album_artist--taglib,kid3-opus,kid3-cli,opus,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-opus--opus--genre--taglib,kid3-opus,kid3-cli,opus,genre,taglib,taglib,Rock | Jazz,Rock|Jazz,false,joined
+kid3-opus--opus--artist--kid3,kid3-opus,kid3-cli,opus,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-opus--opus--album_artist--kid3,kid3-opus,kid3-cli,opus,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-opus--opus--genre--kid3,kid3-opus,kid3-cli,opus,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+kid3-opus--opus--artist--tinytag,kid3-opus,kid3-cli,opus,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-opus--opus--album_artist--tinytag,kid3-opus,kid3-cli,opus,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-opus--opus--genre--tinytag,kid3-opus,kid3-cli,opus,genre,tinytag,tinytag,Rock | Jazz,Rock|Jazz,false,joined
+kid3-opus--opus--artist--mediainfo,kid3-opus,kid3-cli,opus,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-opus--opus--album_artist--mediainfo,kid3-opus,kid3-cli,opus,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-opus--opus--genre--mediainfo,kid3-opus,kid3-cli,opus,genre,mediainfo,mediainfo,Rock | Jazz,Rock|Jazz,false,joined
+kid3-opus--opus--artist--tageditor,kid3-opus,kid3-cli,opus,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist|Beta Artist,false,joined
+kid3-opus--opus--album_artist--tageditor,kid3-opus,kid3-cli,opus,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album|Beta Album,false,joined
+kid3-opus--opus--genre--tageditor,kid3-opus,kid3-cli,opus,genre,tageditor,tageditor,Rock | Jazz,Rock|Jazz,false,joined
+kid3-ape--ape--artist--mutagen,kid3-ape,kid3-cli,ape,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-ape--ape--album_artist--mutagen,kid3-ape,kid3-cli,ape,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-ape--ape--genre--mutagen,kid3-ape,kid3-cli,ape,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+kid3-ape--ape--artist--ffprobe,kid3-ape,kid3-cli,ape,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+kid3-ape--ape--album_artist--ffprobe,kid3-ape,kid3-cli,ape,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album,false,first_only
+kid3-ape--ape--genre--ffprobe,kid3-ape,kid3-cli,ape,genre,ffprobe,ffprobe,Rock | Jazz,Rock,false,first_only
+kid3-ape--ape--artist--exiftool,kid3-ape,kid3-cli,ape,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha ArtistBeta Artist,false,joined
+kid3-ape--ape--album_artist--exiftool,kid3-ape,kid3-cli,ape,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha AlbumBeta Album,false,joined
+kid3-ape--ape--genre--exiftool,kid3-ape,kid3-cli,ape,genre,exiftool,exiftool,Rock | Jazz,RockJazz,false,joined
+kid3-ape--ape--artist--taglib,kid3-ape,kid3-cli,ape,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-ape--ape--album_artist--taglib,kid3-ape,kid3-cli,ape,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-ape--ape--genre--taglib,kid3-ape,kid3-cli,ape,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+kid3-ape--ape--artist--kid3,kid3-ape,kid3-cli,ape,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+kid3-ape--ape--album_artist--kid3,kid3-ape,kid3-cli,ape,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+kid3-ape--ape--genre--kid3,kid3-ape,kid3-cli,ape,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+kid3-ape--ape--artist--mediainfo,kid3-ape,kid3-cli,ape,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+kid3-ape--ape--album_artist--mediainfo,kid3-ape,kid3-cli,ape,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,,false,empty
+kid3-ape--ape--genre--mediainfo,kid3-ape,kid3-cli,ape,genre,mediainfo,mediainfo,Rock | Jazz,Rock,false,first_only
+ffmpeg-mp3-id3v24--mp3--artist--mutagen,ffmpeg-mp3-id3v24,ffmpeg,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v24--mp3--album_artist--mutagen,ffmpeg-mp3-id3v24,ffmpeg,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v24--mp3--genre--mutagen,ffmpeg-mp3-id3v24,ffmpeg,mp3,genre,mutagen,mutagen,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v24--mp3--artist--ffprobe,ffmpeg-mp3-id3v24,ffmpeg,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v24--mp3--album_artist--ffprobe,ffmpeg-mp3-id3v24,ffmpeg,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v24--mp3--genre--ffprobe,ffmpeg-mp3-id3v24,ffmpeg,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v24--mp3--artist--exiftool,ffmpeg-mp3-id3v24,ffmpeg,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v24--mp3--album_artist--exiftool,ffmpeg-mp3-id3v24,ffmpeg,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v24--mp3--genre--exiftool,ffmpeg-mp3-id3v24,ffmpeg,mp3,genre,exiftool,exiftool,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v24--mp3--artist--taglib,ffmpeg-mp3-id3v24,ffmpeg,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v24--mp3--album_artist--taglib,ffmpeg-mp3-id3v24,ffmpeg,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v24--mp3--genre--taglib,ffmpeg-mp3-id3v24,ffmpeg,mp3,genre,taglib,taglib,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v24--mp3--artist--kid3,ffmpeg-mp3-id3v24,ffmpeg,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v24--mp3--album_artist--kid3,ffmpeg-mp3-id3v24,ffmpeg,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v24--mp3--genre--kid3,ffmpeg-mp3-id3v24,ffmpeg,mp3,genre,kid3,kid3-cli,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v24--mp3--artist--tinytag,ffmpeg-mp3-id3v24,ffmpeg,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v24--mp3--album_artist--tinytag,ffmpeg-mp3-id3v24,ffmpeg,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v24--mp3--genre--tinytag,ffmpeg-mp3-id3v24,ffmpeg,mp3,genre,tinytag,tinytag,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v24--mp3--artist--mediainfo,ffmpeg-mp3-id3v24,ffmpeg,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v24--mp3--album_artist--mediainfo,ffmpeg-mp3-id3v24,ffmpeg,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v24--mp3--genre--mediainfo,ffmpeg-mp3-id3v24,ffmpeg,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v24--mp3--artist--tageditor,ffmpeg-mp3-id3v24,ffmpeg,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v24--mp3--album_artist--tageditor,ffmpeg-mp3-id3v24,ffmpeg,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v24--mp3--genre--tageditor,ffmpeg-mp3-id3v24,ffmpeg,mp3,genre,tageditor,tageditor,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v23--mp3--artist--mutagen,ffmpeg-mp3-id3v23,ffmpeg,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v23--mp3--album_artist--mutagen,ffmpeg-mp3-id3v23,ffmpeg,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v23--mp3--genre--mutagen,ffmpeg-mp3-id3v23,ffmpeg,mp3,genre,mutagen,mutagen,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v23--mp3--artist--ffprobe,ffmpeg-mp3-id3v23,ffmpeg,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v23--mp3--album_artist--ffprobe,ffmpeg-mp3-id3v23,ffmpeg,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v23--mp3--genre--ffprobe,ffmpeg-mp3-id3v23,ffmpeg,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v23--mp3--artist--exiftool,ffmpeg-mp3-id3v23,ffmpeg,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v23--mp3--album_artist--exiftool,ffmpeg-mp3-id3v23,ffmpeg,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v23--mp3--genre--exiftool,ffmpeg-mp3-id3v23,ffmpeg,mp3,genre,exiftool,exiftool,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v23--mp3--artist--taglib,ffmpeg-mp3-id3v23,ffmpeg,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v23--mp3--album_artist--taglib,ffmpeg-mp3-id3v23,ffmpeg,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v23--mp3--genre--taglib,ffmpeg-mp3-id3v23,ffmpeg,mp3,genre,taglib,taglib,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v23--mp3--artist--kid3,ffmpeg-mp3-id3v23,ffmpeg,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v23--mp3--album_artist--kid3,ffmpeg-mp3-id3v23,ffmpeg,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v23--mp3--genre--kid3,ffmpeg-mp3-id3v23,ffmpeg,mp3,genre,kid3,kid3-cli,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v23--mp3--artist--tinytag,ffmpeg-mp3-id3v23,ffmpeg,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v23--mp3--album_artist--tinytag,ffmpeg-mp3-id3v23,ffmpeg,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v23--mp3--genre--tinytag,ffmpeg-mp3-id3v23,ffmpeg,mp3,genre,tinytag,tinytag,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v23--mp3--artist--mediainfo,ffmpeg-mp3-id3v23,ffmpeg,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v23--mp3--album_artist--mediainfo,ffmpeg-mp3-id3v23,ffmpeg,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v23--mp3--genre--mediainfo,ffmpeg-mp3-id3v23,ffmpeg,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-id3v23--mp3--artist--tageditor,ffmpeg-mp3-id3v23,ffmpeg,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-id3v23--mp3--album_artist--tageditor,ffmpeg-mp3-id3v23,ffmpeg,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-id3v23--mp3--genre--tageditor,ffmpeg-mp3-id3v23,ffmpeg,mp3,genre,tageditor,tageditor,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-apev2--mp3--artist--mutagen,ffmpeg-mp3-apev2,ffmpeg,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-apev2--mp3--album_artist--mutagen,ffmpeg-mp3-apev2,ffmpeg,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-apev2--mp3--genre--mutagen,ffmpeg-mp3-apev2,ffmpeg,mp3,genre,mutagen,mutagen,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-apev2--mp3--artist--ffprobe,ffmpeg-mp3-apev2,ffmpeg,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-apev2--mp3--album_artist--ffprobe,ffmpeg-mp3-apev2,ffmpeg,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-apev2--mp3--genre--ffprobe,ffmpeg-mp3-apev2,ffmpeg,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-apev2--mp3--artist--exiftool,ffmpeg-mp3-apev2,ffmpeg,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-apev2--mp3--album_artist--exiftool,ffmpeg-mp3-apev2,ffmpeg,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-apev2--mp3--genre--exiftool,ffmpeg-mp3-apev2,ffmpeg,mp3,genre,exiftool,exiftool,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-apev2--mp3--artist--taglib,ffmpeg-mp3-apev2,ffmpeg,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-apev2--mp3--album_artist--taglib,ffmpeg-mp3-apev2,ffmpeg,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-apev2--mp3--genre--taglib,ffmpeg-mp3-apev2,ffmpeg,mp3,genre,taglib,taglib,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-apev2--mp3--artist--kid3,ffmpeg-mp3-apev2,ffmpeg,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-apev2--mp3--album_artist--kid3,ffmpeg-mp3-apev2,ffmpeg,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-apev2--mp3--genre--kid3,ffmpeg-mp3-apev2,ffmpeg,mp3,genre,kid3,kid3-cli,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-apev2--mp3--artist--tinytag,ffmpeg-mp3-apev2,ffmpeg,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-apev2--mp3--album_artist--tinytag,ffmpeg-mp3-apev2,ffmpeg,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-apev2--mp3--genre--tinytag,ffmpeg-mp3-apev2,ffmpeg,mp3,genre,tinytag,tinytag,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-apev2--mp3--artist--mediainfo,ffmpeg-mp3-apev2,ffmpeg,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-apev2--mp3--album_artist--mediainfo,ffmpeg-mp3-apev2,ffmpeg,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-apev2--mp3--genre--mediainfo,ffmpeg-mp3-apev2,ffmpeg,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp3-apev2--mp3--artist--tageditor,ffmpeg-mp3-apev2,ffmpeg,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp3-apev2--mp3--album_artist--tageditor,ffmpeg-mp3-apev2,ffmpeg,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp3-apev2--mp3--genre--tageditor,ffmpeg-mp3-apev2,ffmpeg,mp3,genre,tageditor,tageditor,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp4-itunes--mp4--artist--mutagen,ffmpeg-mp4-itunes,ffmpeg,mp4,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp4-itunes--mp4--album_artist--mutagen,ffmpeg-mp4-itunes,ffmpeg,mp4,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp4-itunes--mp4--genre--mutagen,ffmpeg-mp4-itunes,ffmpeg,mp4,genre,mutagen,mutagen,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp4-itunes--mp4--artist--ffprobe,ffmpeg-mp4-itunes,ffmpeg,mp4,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp4-itunes--mp4--album_artist--ffprobe,ffmpeg-mp4-itunes,ffmpeg,mp4,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp4-itunes--mp4--genre--ffprobe,ffmpeg-mp4-itunes,ffmpeg,mp4,genre,ffprobe,ffprobe,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp4-itunes--mp4--artist--exiftool,ffmpeg-mp4-itunes,ffmpeg,mp4,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp4-itunes--mp4--album_artist--exiftool,ffmpeg-mp4-itunes,ffmpeg,mp4,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp4-itunes--mp4--genre--exiftool,ffmpeg-mp4-itunes,ffmpeg,mp4,genre,exiftool,exiftool,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp4-itunes--mp4--artist--taglib,ffmpeg-mp4-itunes,ffmpeg,mp4,artist,taglib,taglib,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp4-itunes--mp4--album_artist--taglib,ffmpeg-mp4-itunes,ffmpeg,mp4,album_artist,taglib,taglib,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp4-itunes--mp4--genre--taglib,ffmpeg-mp4-itunes,ffmpeg,mp4,genre,taglib,taglib,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp4-itunes--mp4--artist--kid3,ffmpeg-mp4-itunes,ffmpeg,mp4,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp4-itunes--mp4--album_artist--kid3,ffmpeg-mp4-itunes,ffmpeg,mp4,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp4-itunes--mp4--genre--kid3,ffmpeg-mp4-itunes,ffmpeg,mp4,genre,kid3,kid3-cli,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp4-itunes--mp4--artist--tinytag,ffmpeg-mp4-itunes,ffmpeg,mp4,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp4-itunes--mp4--album_artist--tinytag,ffmpeg-mp4-itunes,ffmpeg,mp4,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp4-itunes--mp4--genre--tinytag,ffmpeg-mp4-itunes,ffmpeg,mp4,genre,tinytag,tinytag,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp4-itunes--mp4--artist--mediainfo,ffmpeg-mp4-itunes,ffmpeg,mp4,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp4-itunes--mp4--album_artist--mediainfo,ffmpeg-mp4-itunes,ffmpeg,mp4,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp4-itunes--mp4--genre--mediainfo,ffmpeg-mp4-itunes,ffmpeg,mp4,genre,mediainfo,mediainfo,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp4-itunes--mp4--artist--tageditor,ffmpeg-mp4-itunes,ffmpeg,mp4,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp4-itunes--mp4--album_artist--tageditor,ffmpeg-mp4-itunes,ffmpeg,mp4,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp4-itunes--mp4--genre--tageditor,ffmpeg-mp4-itunes,ffmpeg,mp4,genre,tageditor,tageditor,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp4-mdta--mp4--artist--mutagen,ffmpeg-mp4-mdta,ffmpeg,mp4,artist,mutagen,mutagen,Alpha Artist | Beta Artist,,false,empty
+ffmpeg-mp4-mdta--mp4--album_artist--mutagen,ffmpeg-mp4-mdta,ffmpeg,mp4,album_artist,mutagen,mutagen,Alpha Album | Beta Album,,false,empty
+ffmpeg-mp4-mdta--mp4--genre--mutagen,ffmpeg-mp4-mdta,ffmpeg,mp4,genre,mutagen,mutagen,Rock | Jazz,,false,empty
+ffmpeg-mp4-mdta--mp4--artist--ffprobe,ffmpeg-mp4-mdta,ffmpeg,mp4,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp4-mdta--mp4--album_artist--ffprobe,ffmpeg-mp4-mdta,ffmpeg,mp4,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp4-mdta--mp4--genre--ffprobe,ffmpeg-mp4-mdta,ffmpeg,mp4,genre,ffprobe,ffprobe,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp4-mdta--mp4--artist--exiftool,ffmpeg-mp4-mdta,ffmpeg,mp4,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-mp4-mdta--mp4--album_artist--exiftool,ffmpeg-mp4-mdta,ffmpeg,mp4,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-mp4-mdta--mp4--genre--exiftool,ffmpeg-mp4-mdta,ffmpeg,mp4,genre,exiftool,exiftool,Rock | Jazz,Jazz,false,last_only
+ffmpeg-mp4-mdta--mp4--artist--taglib,ffmpeg-mp4-mdta,ffmpeg,mp4,artist,taglib,taglib,Alpha Artist | Beta Artist,,false,empty
+ffmpeg-mp4-mdta--mp4--album_artist--taglib,ffmpeg-mp4-mdta,ffmpeg,mp4,album_artist,taglib,taglib,Alpha Album | Beta Album,,false,empty
+ffmpeg-mp4-mdta--mp4--genre--taglib,ffmpeg-mp4-mdta,ffmpeg,mp4,genre,taglib,taglib,Rock | Jazz,,false,empty
+ffmpeg-mp4-mdta--mp4--artist--kid3,ffmpeg-mp4-mdta,ffmpeg,mp4,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,,false,empty
+ffmpeg-mp4-mdta--mp4--album_artist--kid3,ffmpeg-mp4-mdta,ffmpeg,mp4,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,,false,empty
+ffmpeg-mp4-mdta--mp4--genre--kid3,ffmpeg-mp4-mdta,ffmpeg,mp4,genre,kid3,kid3-cli,Rock | Jazz,,false,empty
+ffmpeg-mp4-mdta--mp4--artist--tinytag,ffmpeg-mp4-mdta,ffmpeg,mp4,artist,tinytag,tinytag,Alpha Artist | Beta Artist,,false,empty
+ffmpeg-mp4-mdta--mp4--album_artist--tinytag,ffmpeg-mp4-mdta,ffmpeg,mp4,album_artist,tinytag,tinytag,Alpha Album | Beta Album,,false,empty
+ffmpeg-mp4-mdta--mp4--genre--tinytag,ffmpeg-mp4-mdta,ffmpeg,mp4,genre,tinytag,tinytag,Rock | Jazz,,false,empty
+ffmpeg-mp4-mdta--mp4--artist--mediainfo,ffmpeg-mp4-mdta,ffmpeg,mp4,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,,false,empty
+ffmpeg-mp4-mdta--mp4--album_artist--mediainfo,ffmpeg-mp4-mdta,ffmpeg,mp4,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,,false,empty
+ffmpeg-mp4-mdta--mp4--genre--mediainfo,ffmpeg-mp4-mdta,ffmpeg,mp4,genre,mediainfo,mediainfo,Rock | Jazz,,false,empty
+ffmpeg-mp4-mdta--mp4--artist--tageditor,ffmpeg-mp4-mdta,ffmpeg,mp4,artist,tageditor,tageditor,Alpha Artist | Beta Artist,,false,empty
+ffmpeg-mp4-mdta--mp4--album_artist--tageditor,ffmpeg-mp4-mdta,ffmpeg,mp4,album_artist,tageditor,tageditor,Alpha Album | Beta Album,,false,empty
+ffmpeg-mp4-mdta--mp4--genre--tageditor,ffmpeg-mp4-mdta,ffmpeg,mp4,genre,tageditor,tageditor,Rock | Jazz,,false,empty
+ffmpeg-flac--flac--artist--mutagen,ffmpeg-flac,ffmpeg,flac,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-flac--flac--album_artist--mutagen,ffmpeg-flac,ffmpeg,flac,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-flac--flac--genre--mutagen,ffmpeg-flac,ffmpeg,flac,genre,mutagen,mutagen,Rock | Jazz,Jazz,false,last_only
+ffmpeg-flac--flac--artist--ffprobe,ffmpeg-flac,ffmpeg,flac,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-flac--flac--album_artist--ffprobe,ffmpeg-flac,ffmpeg,flac,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-flac--flac--genre--ffprobe,ffmpeg-flac,ffmpeg,flac,genre,ffprobe,ffprobe,Rock | Jazz,Jazz,false,last_only
+ffmpeg-flac--flac--artist--exiftool,ffmpeg-flac,ffmpeg,flac,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-flac--flac--album_artist--exiftool,ffmpeg-flac,ffmpeg,flac,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-flac--flac--genre--exiftool,ffmpeg-flac,ffmpeg,flac,genre,exiftool,exiftool,Rock | Jazz,Jazz,false,last_only
+ffmpeg-flac--flac--artist--taglib,ffmpeg-flac,ffmpeg,flac,artist,taglib,taglib,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-flac--flac--album_artist--taglib,ffmpeg-flac,ffmpeg,flac,album_artist,taglib,taglib,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-flac--flac--genre--taglib,ffmpeg-flac,ffmpeg,flac,genre,taglib,taglib,Rock | Jazz,Jazz,false,last_only
+ffmpeg-flac--flac--artist--kid3,ffmpeg-flac,ffmpeg,flac,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-flac--flac--album_artist--kid3,ffmpeg-flac,ffmpeg,flac,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-flac--flac--genre--kid3,ffmpeg-flac,ffmpeg,flac,genre,kid3,kid3-cli,Rock | Jazz,Jazz,false,last_only
+ffmpeg-flac--flac--artist--tinytag,ffmpeg-flac,ffmpeg,flac,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-flac--flac--album_artist--tinytag,ffmpeg-flac,ffmpeg,flac,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-flac--flac--genre--tinytag,ffmpeg-flac,ffmpeg,flac,genre,tinytag,tinytag,Rock | Jazz,Jazz,false,last_only
+ffmpeg-flac--flac--artist--mediainfo,ffmpeg-flac,ffmpeg,flac,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-flac--flac--album_artist--mediainfo,ffmpeg-flac,ffmpeg,flac,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-flac--flac--genre--mediainfo,ffmpeg-flac,ffmpeg,flac,genre,mediainfo,mediainfo,Rock | Jazz,Jazz,false,last_only
+ffmpeg-flac--flac--artist--tageditor,ffmpeg-flac,ffmpeg,flac,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-flac--flac--album_artist--tageditor,ffmpeg-flac,ffmpeg,flac,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-flac--flac--genre--tageditor,ffmpeg-flac,ffmpeg,flac,genre,tageditor,tageditor,Rock | Jazz,Jazz,false,last_only
+ffmpeg-opus--opus--artist--mutagen,ffmpeg-opus,ffmpeg,opus,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-opus--opus--album_artist--mutagen,ffmpeg-opus,ffmpeg,opus,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-opus--opus--genre--mutagen,ffmpeg-opus,ffmpeg,opus,genre,mutagen,mutagen,Rock | Jazz,Jazz,false,last_only
+ffmpeg-opus--opus--artist--ffprobe,ffmpeg-opus,ffmpeg,opus,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-opus--opus--album_artist--ffprobe,ffmpeg-opus,ffmpeg,opus,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-opus--opus--genre--ffprobe,ffmpeg-opus,ffmpeg,opus,genre,ffprobe,ffprobe,Rock | Jazz,Jazz,false,last_only
+ffmpeg-opus--opus--artist--exiftool,ffmpeg-opus,ffmpeg,opus,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-opus--opus--album_artist--exiftool,ffmpeg-opus,ffmpeg,opus,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-opus--opus--genre--exiftool,ffmpeg-opus,ffmpeg,opus,genre,exiftool,exiftool,Rock | Jazz,Jazz,false,last_only
+ffmpeg-opus--opus--artist--taglib,ffmpeg-opus,ffmpeg,opus,artist,taglib,taglib,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-opus--opus--album_artist--taglib,ffmpeg-opus,ffmpeg,opus,album_artist,taglib,taglib,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-opus--opus--genre--taglib,ffmpeg-opus,ffmpeg,opus,genre,taglib,taglib,Rock | Jazz,Jazz,false,last_only
+ffmpeg-opus--opus--artist--kid3,ffmpeg-opus,ffmpeg,opus,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-opus--opus--album_artist--kid3,ffmpeg-opus,ffmpeg,opus,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-opus--opus--genre--kid3,ffmpeg-opus,ffmpeg,opus,genre,kid3,kid3-cli,Rock | Jazz,Jazz,false,last_only
+ffmpeg-opus--opus--artist--tinytag,ffmpeg-opus,ffmpeg,opus,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-opus--opus--album_artist--tinytag,ffmpeg-opus,ffmpeg,opus,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-opus--opus--genre--tinytag,ffmpeg-opus,ffmpeg,opus,genre,tinytag,tinytag,Rock | Jazz,Jazz,false,last_only
+ffmpeg-opus--opus--artist--mediainfo,ffmpeg-opus,ffmpeg,opus,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-opus--opus--album_artist--mediainfo,ffmpeg-opus,ffmpeg,opus,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-opus--opus--genre--mediainfo,ffmpeg-opus,ffmpeg,opus,genre,mediainfo,mediainfo,Rock | Jazz,Jazz,false,last_only
+ffmpeg-opus--opus--artist--tageditor,ffmpeg-opus,ffmpeg,opus,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+ffmpeg-opus--opus--album_artist--tageditor,ffmpeg-opus,ffmpeg,opus,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Beta Album,false,last_only
+ffmpeg-opus--opus--genre--tageditor,ffmpeg-opus,ffmpeg,opus,genre,tageditor,tageditor,Rock | Jazz,Jazz,false,last_only
+tageditor-mp3-v24--mp3--artist--mutagen,tageditor-mp3-v24,tageditor,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp3-v24--mp3--album_artist--mutagen,tageditor-mp3-v24,tageditor,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp3-v24--mp3--genre--mutagen,tageditor-mp3-v24,tageditor,mp3,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp3-v24--mp3--artist--ffprobe,tageditor-mp3-v24,tageditor,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+tageditor-mp3-v24--mp3--album_artist--ffprobe,tageditor-mp3-v24,tageditor,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album,false,first_only
+tageditor-mp3-v24--mp3--genre--ffprobe,tageditor-mp3-v24,tageditor,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Rock,false,first_only
+tageditor-mp3-v24--mp3--artist--exiftool,tageditor-mp3-v24,tageditor,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+tageditor-mp3-v24--mp3--album_artist--exiftool,tageditor-mp3-v24,tageditor,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+tageditor-mp3-v24--mp3--genre--exiftool,tageditor-mp3-v24,tageditor,mp3,genre,exiftool,exiftool,Rock | Jazz,Rock/Jazz,false,joined
+tageditor-mp3-v24--mp3--artist--taglib,tageditor-mp3-v24,tageditor,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp3-v24--mp3--album_artist--taglib,tageditor-mp3-v24,tageditor,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp3-v24--mp3--genre--taglib,tageditor-mp3-v24,tageditor,mp3,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp3-v24--mp3--artist--kid3,tageditor-mp3-v24,tageditor,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp3-v24--mp3--album_artist--kid3,tageditor-mp3-v24,tageditor,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp3-v24--mp3--genre--kid3,tageditor-mp3-v24,tageditor,mp3,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp3-v24--mp3--artist--tinytag,tageditor-mp3-v24,tageditor,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp3-v24--mp3--album_artist--tinytag,tageditor-mp3-v24,tageditor,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp3-v24--mp3--genre--tinytag,tageditor-mp3-v24,tageditor,mp3,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp3-v24--mp3--artist--mediainfo,tageditor-mp3-v24,tageditor,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+tageditor-mp3-v24--mp3--album_artist--mediainfo,tageditor-mp3-v24,tageditor,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album,false,first_only
+tageditor-mp3-v24--mp3--genre--mediainfo,tageditor-mp3-v24,tageditor,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Rock,false,first_only
+tageditor-mp3-v24--mp3--artist--tageditor,tageditor-mp3-v24,tageditor,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp3-v24--mp3--album_artist--tageditor,tageditor-mp3-v24,tageditor,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp3-v24--mp3--genre--tageditor,tageditor-mp3-v24,tageditor,mp3,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp3-v23--mp3--artist--mutagen,tageditor-mp3-v23,tageditor,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp3-v23--mp3--album_artist--mutagen,tageditor-mp3-v23,tageditor,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp3-v23--mp3--genre--mutagen,tageditor-mp3-v23,tageditor,mp3,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp3-v23--mp3--artist--ffprobe,tageditor-mp3-v23,tageditor,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+tageditor-mp3-v23--mp3--album_artist--ffprobe,tageditor-mp3-v23,tageditor,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album,false,first_only
+tageditor-mp3-v23--mp3--genre--ffprobe,tageditor-mp3-v23,tageditor,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Rock,false,first_only
+tageditor-mp3-v23--mp3--artist--exiftool,tageditor-mp3-v23,tageditor,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist/Beta Artist,false,joined
+tageditor-mp3-v23--mp3--album_artist--exiftool,tageditor-mp3-v23,tageditor,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album/Beta Album,false,joined
+tageditor-mp3-v23--mp3--genre--exiftool,tageditor-mp3-v23,tageditor,mp3,genre,exiftool,exiftool,Rock | Jazz,Rock/Jazz,false,joined
+tageditor-mp3-v23--mp3--artist--taglib,tageditor-mp3-v23,tageditor,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp3-v23--mp3--album_artist--taglib,tageditor-mp3-v23,tageditor,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp3-v23--mp3--genre--taglib,tageditor-mp3-v23,tageditor,mp3,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp3-v23--mp3--artist--kid3,tageditor-mp3-v23,tageditor,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp3-v23--mp3--album_artist--kid3,tageditor-mp3-v23,tageditor,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp3-v23--mp3--genre--kid3,tageditor-mp3-v23,tageditor,mp3,genre,kid3,kid3-cli,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp3-v23--mp3--artist--tinytag,tageditor-mp3-v23,tageditor,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp3-v23--mp3--album_artist--tinytag,tageditor-mp3-v23,tageditor,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp3-v23--mp3--genre--tinytag,tageditor-mp3-v23,tageditor,mp3,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp3-v23--mp3--artist--mediainfo,tageditor-mp3-v23,tageditor,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+tageditor-mp3-v23--mp3--album_artist--mediainfo,tageditor-mp3-v23,tageditor,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album,false,first_only
+tageditor-mp3-v23--mp3--genre--mediainfo,tageditor-mp3-v23,tageditor,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Rock,false,first_only
+tageditor-mp3-v23--mp3--artist--tageditor,tageditor-mp3-v23,tageditor,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp3-v23--mp3--album_artist--tageditor,tageditor-mp3-v23,tageditor,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp3-v23--mp3--genre--tageditor,tageditor-mp3-v23,tageditor,mp3,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp4--mp4--artist--mutagen,tageditor-mp4,tageditor,mp4,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp4--mp4--album_artist--mutagen,tageditor-mp4,tageditor,mp4,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp4--mp4--genre--mutagen,tageditor-mp4,tageditor,mp4,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp4--mp4--artist--ffprobe,tageditor-mp4,tageditor,mp4,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+tageditor-mp4--mp4--album_artist--ffprobe,tageditor-mp4,tageditor,mp4,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Beta Album,false,last_only
+tageditor-mp4--mp4--genre--ffprobe,tageditor-mp4,tageditor,mp4,genre,ffprobe,ffprobe,Rock | Jazz,Jazz,false,last_only
+tageditor-mp4--mp4--artist--exiftool,tageditor-mp4,tageditor,mp4,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp4--mp4--album_artist--exiftool,tageditor-mp4,tageditor,mp4,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp4--mp4--genre--exiftool,tageditor-mp4,tageditor,mp4,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp4--mp4--artist--taglib,tageditor-mp4,tageditor,mp4,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+tageditor-mp4--mp4--album_artist--taglib,tageditor-mp4,tageditor,mp4,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album,false,first_only
+tageditor-mp4--mp4--genre--taglib,tageditor-mp4,tageditor,mp4,genre,taglib,taglib,Rock | Jazz,Rock,false,first_only
+tageditor-mp4--mp4--artist--kid3,tageditor-mp4,tageditor,mp4,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+tageditor-mp4--mp4--album_artist--kid3,tageditor-mp4,tageditor,mp4,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album,false,first_only
+tageditor-mp4--mp4--genre--kid3,tageditor-mp4,tageditor,mp4,genre,kid3,kid3-cli,Rock | Jazz,Rock,false,first_only
+tageditor-mp4--mp4--artist--tinytag,tageditor-mp4,tageditor,mp4,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp4--mp4--album_artist--tinytag,tageditor-mp4,tageditor,mp4,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp4--mp4--genre--tinytag,tageditor-mp4,tageditor,mp4,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-mp4--mp4--artist--mediainfo,tageditor-mp4,tageditor,mp4,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+tageditor-mp4--mp4--album_artist--mediainfo,tageditor-mp4,tageditor,mp4,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+tageditor-mp4--mp4--genre--mediainfo,tageditor-mp4,tageditor,mp4,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+tageditor-mp4--mp4--artist--tageditor,tageditor-mp4,tageditor,mp4,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-mp4--mp4--album_artist--tageditor,tageditor-mp4,tageditor,mp4,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-mp4--mp4--genre--tageditor,tageditor-mp4,tageditor,mp4,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-flac--flac--artist--mutagen,tageditor-flac,tageditor,flac,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-flac--flac--album_artist--mutagen,tageditor-flac,tageditor,flac,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-flac--flac--genre--mutagen,tageditor-flac,tageditor,flac,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-flac--flac--artist--ffprobe,tageditor-flac,tageditor,flac,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist;Beta Artist,false,joined
+tageditor-flac--flac--album_artist--ffprobe,tageditor-flac,tageditor,flac,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album;Beta Album,false,joined
+tageditor-flac--flac--genre--ffprobe,tageditor-flac,tageditor,flac,genre,ffprobe,ffprobe,Rock | Jazz,Rock;Jazz,false,joined
+tageditor-flac--flac--artist--exiftool,tageditor-flac,tageditor,flac,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-flac--flac--album_artist--exiftool,tageditor-flac,tageditor,flac,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-flac--flac--genre--exiftool,tageditor-flac,tageditor,flac,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-flac--flac--artist--taglib,tageditor-flac,tageditor,flac,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-flac--flac--album_artist--taglib,tageditor-flac,tageditor,flac,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-flac--flac--genre--taglib,tageditor-flac,tageditor,flac,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-flac--flac--artist--kid3,tageditor-flac,tageditor,flac,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+tageditor-flac--flac--album_artist--kid3,tageditor-flac,tageditor,flac,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album,false,first_only
+tageditor-flac--flac--genre--kid3,tageditor-flac,tageditor,flac,genre,kid3,kid3-cli,Rock | Jazz,Rock,false,first_only
+tageditor-flac--flac--artist--tinytag,tageditor-flac,tageditor,flac,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-flac--flac--album_artist--tinytag,tageditor-flac,tageditor,flac,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-flac--flac--genre--tinytag,tageditor-flac,tageditor,flac,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-flac--flac--artist--mediainfo,tageditor-flac,tageditor,flac,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+tageditor-flac--flac--album_artist--mediainfo,tageditor-flac,tageditor,flac,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+tageditor-flac--flac--genre--mediainfo,tageditor-flac,tageditor,flac,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+tageditor-flac--flac--artist--tageditor,tageditor-flac,tageditor,flac,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-flac--flac--album_artist--tageditor,tageditor-flac,tageditor,flac,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-flac--flac--genre--tageditor,tageditor-flac,tageditor,flac,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-opus--opus--artist--mutagen,tageditor-opus,tageditor,opus,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-opus--opus--album_artist--mutagen,tageditor-opus,tageditor,opus,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-opus--opus--genre--mutagen,tageditor-opus,tageditor,opus,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-opus--opus--artist--ffprobe,tageditor-opus,tageditor,opus,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist;Beta Artist,false,joined
+tageditor-opus--opus--album_artist--ffprobe,tageditor-opus,tageditor,opus,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album;Beta Album,false,joined
+tageditor-opus--opus--genre--ffprobe,tageditor-opus,tageditor,opus,genre,ffprobe,ffprobe,Rock | Jazz,Rock;Jazz,false,joined
+tageditor-opus--opus--artist--exiftool,tageditor-opus,tageditor,opus,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-opus--opus--album_artist--exiftool,tageditor-opus,tageditor,opus,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-opus--opus--genre--exiftool,tageditor-opus,tageditor,opus,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-opus--opus--artist--taglib,tageditor-opus,tageditor,opus,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-opus--opus--album_artist--taglib,tageditor-opus,tageditor,opus,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-opus--opus--genre--taglib,tageditor-opus,tageditor,opus,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-opus--opus--artist--kid3,tageditor-opus,tageditor,opus,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+tageditor-opus--opus--album_artist--kid3,tageditor-opus,tageditor,opus,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album,false,first_only
+tageditor-opus--opus--genre--kid3,tageditor-opus,tageditor,opus,genre,kid3,kid3-cli,Rock | Jazz,Rock,false,first_only
+tageditor-opus--opus--artist--tinytag,tageditor-opus,tageditor,opus,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-opus--opus--album_artist--tinytag,tageditor-opus,tageditor,opus,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-opus--opus--genre--tinytag,tageditor-opus,tageditor,opus,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+tageditor-opus--opus--artist--mediainfo,tageditor-opus,tageditor,opus,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+tageditor-opus--opus--album_artist--mediainfo,tageditor-opus,tageditor,opus,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+tageditor-opus--opus--genre--mediainfo,tageditor-opus,tageditor,opus,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+tageditor-opus--opus--artist--tageditor,tageditor-opus,tageditor,opus,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+tageditor-opus--opus--album_artist--tageditor,tageditor-opus,tageditor,opus,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+tageditor-opus--opus--genre--tageditor,tageditor-opus,tageditor,opus,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+eyed3-mp3-v24--mp3--artist--mutagen,eyed3-mp3-v24,eyeD3,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v24--mp3--album_artist--mutagen,eyed3-mp3-v24,eyeD3,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v24--mp3--genre--mutagen,eyed3-mp3-v24,eyeD3,mp3,genre,mutagen,mutagen,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v24--mp3--artist--ffprobe,eyed3-mp3-v24,eyeD3,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v24--mp3--album_artist--ffprobe,eyed3-mp3-v24,eyeD3,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v24--mp3--genre--ffprobe,eyed3-mp3-v24,eyeD3,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v24--mp3--artist--exiftool,eyed3-mp3-v24,eyeD3,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v24--mp3--album_artist--exiftool,eyed3-mp3-v24,eyeD3,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v24--mp3--genre--exiftool,eyed3-mp3-v24,eyeD3,mp3,genre,exiftool,exiftool,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v24--mp3--artist--taglib,eyed3-mp3-v24,eyeD3,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v24--mp3--album_artist--taglib,eyed3-mp3-v24,eyeD3,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v24--mp3--genre--taglib,eyed3-mp3-v24,eyeD3,mp3,genre,taglib,taglib,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v24--mp3--artist--kid3,eyed3-mp3-v24,eyeD3,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v24--mp3--album_artist--kid3,eyed3-mp3-v24,eyeD3,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v24--mp3--genre--kid3,eyed3-mp3-v24,eyeD3,mp3,genre,kid3,kid3-cli,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v24--mp3--artist--tinytag,eyed3-mp3-v24,eyeD3,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v24--mp3--album_artist--tinytag,eyed3-mp3-v24,eyeD3,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v24--mp3--genre--tinytag,eyed3-mp3-v24,eyeD3,mp3,genre,tinytag,tinytag,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v24--mp3--artist--mediainfo,eyed3-mp3-v24,eyeD3,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v24--mp3--album_artist--mediainfo,eyed3-mp3-v24,eyeD3,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v24--mp3--genre--mediainfo,eyed3-mp3-v24,eyeD3,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v24--mp3--artist--tageditor,eyed3-mp3-v24,eyeD3,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v24--mp3--album_artist--tageditor,eyed3-mp3-v24,eyeD3,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v24--mp3--genre--tageditor,eyed3-mp3-v24,eyeD3,mp3,genre,tageditor,tageditor,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v23--mp3--artist--mutagen,eyed3-mp3-v23,eyeD3,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v23--mp3--album_artist--mutagen,eyed3-mp3-v23,eyeD3,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v23--mp3--genre--mutagen,eyed3-mp3-v23,eyeD3,mp3,genre,mutagen,mutagen,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v23--mp3--artist--ffprobe,eyed3-mp3-v23,eyeD3,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v23--mp3--album_artist--ffprobe,eyed3-mp3-v23,eyeD3,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v23--mp3--genre--ffprobe,eyed3-mp3-v23,eyeD3,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v23--mp3--artist--exiftool,eyed3-mp3-v23,eyeD3,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v23--mp3--album_artist--exiftool,eyed3-mp3-v23,eyeD3,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v23--mp3--genre--exiftool,eyed3-mp3-v23,eyeD3,mp3,genre,exiftool,exiftool,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v23--mp3--artist--taglib,eyed3-mp3-v23,eyeD3,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v23--mp3--album_artist--taglib,eyed3-mp3-v23,eyeD3,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v23--mp3--genre--taglib,eyed3-mp3-v23,eyeD3,mp3,genre,taglib,taglib,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v23--mp3--artist--kid3,eyed3-mp3-v23,eyeD3,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v23--mp3--album_artist--kid3,eyed3-mp3-v23,eyeD3,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v23--mp3--genre--kid3,eyed3-mp3-v23,eyeD3,mp3,genre,kid3,kid3-cli,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v23--mp3--artist--tinytag,eyed3-mp3-v23,eyeD3,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v23--mp3--album_artist--tinytag,eyed3-mp3-v23,eyeD3,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v23--mp3--genre--tinytag,eyed3-mp3-v23,eyeD3,mp3,genre,tinytag,tinytag,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v23--mp3--artist--mediainfo,eyed3-mp3-v23,eyeD3,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v23--mp3--album_artist--mediainfo,eyed3-mp3-v23,eyeD3,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v23--mp3--genre--mediainfo,eyed3-mp3-v23,eyeD3,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Jazz,false,last_only
+eyed3-mp3-v23--mp3--artist--tageditor,eyed3-mp3-v23,eyeD3,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+eyed3-mp3-v23--mp3--album_artist--tageditor,eyed3-mp3-v23,eyeD3,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Beta Album,false,last_only
+eyed3-mp3-v23--mp3--genre--tageditor,eyed3-mp3-v23,eyeD3,mp3,genre,tageditor,tageditor,Rock | Jazz,Jazz,false,last_only
+id3v2-mp3--mp3--artist--mutagen,id3v2-mp3,id3v2,mp3,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+id3v2-mp3--mp3--album_artist--mutagen,id3v2-mp3,id3v2,mp3,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Beta Album,false,last_only
+id3v2-mp3--mp3--genre--mutagen,id3v2-mp3,id3v2,mp3,genre,mutagen,mutagen,Rock | Jazz,Jazz,false,last_only
+id3v2-mp3--mp3--artist--ffprobe,id3v2-mp3,id3v2,mp3,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+id3v2-mp3--mp3--album_artist--ffprobe,id3v2-mp3,id3v2,mp3,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Beta Album,false,last_only
+id3v2-mp3--mp3--genre--ffprobe,id3v2-mp3,id3v2,mp3,genre,ffprobe,ffprobe,Rock | Jazz,Jazz,false,last_only
+id3v2-mp3--mp3--artist--exiftool,id3v2-mp3,id3v2,mp3,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Beta Artist | Beta Artist,false,partial
+id3v2-mp3--mp3--album_artist--exiftool,id3v2-mp3,id3v2,mp3,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Beta Album,false,last_only
+id3v2-mp3--mp3--genre--exiftool,id3v2-mp3,id3v2,mp3,genre,exiftool,exiftool,Rock | Jazz,Jazz | None,false,partial
+id3v2-mp3--mp3--artist--taglib,id3v2-mp3,id3v2,mp3,artist,taglib,taglib,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+id3v2-mp3--mp3--album_artist--taglib,id3v2-mp3,id3v2,mp3,album_artist,taglib,taglib,Alpha Album | Beta Album,Beta Album,false,last_only
+id3v2-mp3--mp3--genre--taglib,id3v2-mp3,id3v2,mp3,genre,taglib,taglib,Rock | Jazz,Jazz,false,last_only
+id3v2-mp3--mp3--artist--kid3,id3v2-mp3,id3v2,mp3,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+id3v2-mp3--mp3--album_artist--kid3,id3v2-mp3,id3v2,mp3,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Beta Album,false,last_only
+id3v2-mp3--mp3--genre--kid3,id3v2-mp3,id3v2,mp3,genre,kid3,kid3-cli,Rock | Jazz,Jazz,false,last_only
+id3v2-mp3--mp3--artist--tinytag,id3v2-mp3,id3v2,mp3,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+id3v2-mp3--mp3--album_artist--tinytag,id3v2-mp3,id3v2,mp3,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Beta Album,false,last_only
+id3v2-mp3--mp3--genre--tinytag,id3v2-mp3,id3v2,mp3,genre,tinytag,tinytag,Rock | Jazz,Jazz,false,last_only
+id3v2-mp3--mp3--artist--mediainfo,id3v2-mp3,id3v2,mp3,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+id3v2-mp3--mp3--album_artist--mediainfo,id3v2-mp3,id3v2,mp3,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Beta Album,false,last_only
+id3v2-mp3--mp3--genre--mediainfo,id3v2-mp3,id3v2,mp3,genre,mediainfo,mediainfo,Rock | Jazz,Jazz,false,last_only
+id3v2-mp3--mp3--artist--tageditor,id3v2-mp3,id3v2,mp3,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Beta Artist | Beta Artist,false,partial
+id3v2-mp3--mp3--album_artist--tageditor,id3v2-mp3,id3v2,mp3,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Beta Album,false,last_only
+id3v2-mp3--mp3--genre--tageditor,id3v2-mp3,id3v2,mp3,genre,tageditor,tageditor,Rock | Jazz,Jazz,false,last_only
+atomicparsley-mp4--mp4--artist--mutagen,atomicparsley-mp4,AtomicParsley,mp4,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+atomicparsley-mp4--mp4--album_artist--mutagen,atomicparsley-mp4,AtomicParsley,mp4,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Beta Album,false,last_only
+atomicparsley-mp4--mp4--genre--mutagen,atomicparsley-mp4,AtomicParsley,mp4,genre,mutagen,mutagen,Rock | Jazz,Jazz,false,last_only
+atomicparsley-mp4--mp4--artist--ffprobe,atomicparsley-mp4,AtomicParsley,mp4,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+atomicparsley-mp4--mp4--album_artist--ffprobe,atomicparsley-mp4,AtomicParsley,mp4,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Beta Album,false,last_only
+atomicparsley-mp4--mp4--genre--ffprobe,atomicparsley-mp4,AtomicParsley,mp4,genre,ffprobe,ffprobe,Rock | Jazz,Jazz,false,last_only
+atomicparsley-mp4--mp4--artist--exiftool,atomicparsley-mp4,AtomicParsley,mp4,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+atomicparsley-mp4--mp4--album_artist--exiftool,atomicparsley-mp4,AtomicParsley,mp4,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Beta Album,false,last_only
+atomicparsley-mp4--mp4--genre--exiftool,atomicparsley-mp4,AtomicParsley,mp4,genre,exiftool,exiftool,Rock | Jazz,Jazz,false,last_only
+atomicparsley-mp4--mp4--artist--taglib,atomicparsley-mp4,AtomicParsley,mp4,artist,taglib,taglib,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+atomicparsley-mp4--mp4--album_artist--taglib,atomicparsley-mp4,AtomicParsley,mp4,album_artist,taglib,taglib,Alpha Album | Beta Album,Beta Album,false,last_only
+atomicparsley-mp4--mp4--genre--taglib,atomicparsley-mp4,AtomicParsley,mp4,genre,taglib,taglib,Rock | Jazz,Jazz,false,last_only
+atomicparsley-mp4--mp4--artist--kid3,atomicparsley-mp4,AtomicParsley,mp4,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+atomicparsley-mp4--mp4--album_artist--kid3,atomicparsley-mp4,AtomicParsley,mp4,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Beta Album,false,last_only
+atomicparsley-mp4--mp4--genre--kid3,atomicparsley-mp4,AtomicParsley,mp4,genre,kid3,kid3-cli,Rock | Jazz,Jazz,false,last_only
+atomicparsley-mp4--mp4--artist--tinytag,atomicparsley-mp4,AtomicParsley,mp4,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+atomicparsley-mp4--mp4--album_artist--tinytag,atomicparsley-mp4,AtomicParsley,mp4,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Beta Album,false,last_only
+atomicparsley-mp4--mp4--genre--tinytag,atomicparsley-mp4,AtomicParsley,mp4,genre,tinytag,tinytag,Rock | Jazz,Jazz,false,last_only
+atomicparsley-mp4--mp4--artist--mediainfo,atomicparsley-mp4,AtomicParsley,mp4,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+atomicparsley-mp4--mp4--album_artist--mediainfo,atomicparsley-mp4,AtomicParsley,mp4,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Beta Album,false,last_only
+atomicparsley-mp4--mp4--genre--mediainfo,atomicparsley-mp4,AtomicParsley,mp4,genre,mediainfo,mediainfo,Rock | Jazz,Jazz,false,last_only
+atomicparsley-mp4--mp4--artist--tageditor,atomicparsley-mp4,AtomicParsley,mp4,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Beta Artist,false,last_only
+atomicparsley-mp4--mp4--album_artist--tageditor,atomicparsley-mp4,AtomicParsley,mp4,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Beta Album,false,last_only
+atomicparsley-mp4--mp4--genre--tageditor,atomicparsley-mp4,AtomicParsley,mp4,genre,tageditor,tageditor,Rock | Jazz,,false,empty
+exiftool-mp4--mp4--artist--mutagen,exiftool-mp4,exiftool,mp4,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist; Beta Artist,false,joined
+exiftool-mp4--mp4--album_artist--mutagen,exiftool-mp4,exiftool,mp4,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album; Beta Album,false,joined
+exiftool-mp4--mp4--genre--mutagen,exiftool-mp4,exiftool,mp4,genre,mutagen,mutagen,Rock | Jazz,Rock; Jazz,false,joined
+exiftool-mp4--mp4--artist--ffprobe,exiftool-mp4,exiftool,mp4,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist; Beta Artist,false,joined
+exiftool-mp4--mp4--album_artist--ffprobe,exiftool-mp4,exiftool,mp4,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album; Beta Album,false,joined
+exiftool-mp4--mp4--genre--ffprobe,exiftool-mp4,exiftool,mp4,genre,ffprobe,ffprobe,Rock | Jazz,Rock; Jazz,false,joined
+exiftool-mp4--mp4--artist--exiftool,exiftool-mp4,exiftool,mp4,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist; Beta Artist | Alpha Artist; Beta Artist,false,partial
+exiftool-mp4--mp4--album_artist--exiftool,exiftool-mp4,exiftool,mp4,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album; Beta Album,false,joined
+exiftool-mp4--mp4--genre--exiftool,exiftool-mp4,exiftool,mp4,genre,exiftool,exiftool,Rock | Jazz,Rock; Jazz | Rock; Jazz,false,partial
+exiftool-mp4--mp4--artist--taglib,exiftool-mp4,exiftool,mp4,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist; Beta Artist,false,joined
+exiftool-mp4--mp4--album_artist--taglib,exiftool-mp4,exiftool,mp4,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album; Beta Album,false,joined
+exiftool-mp4--mp4--genre--taglib,exiftool-mp4,exiftool,mp4,genre,taglib,taglib,Rock | Jazz,Rock; Jazz,false,joined
+exiftool-mp4--mp4--artist--kid3,exiftool-mp4,exiftool,mp4,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist; Beta Artist,false,joined
+exiftool-mp4--mp4--album_artist--kid3,exiftool-mp4,exiftool,mp4,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album; Beta Album,false,joined
+exiftool-mp4--mp4--genre--kid3,exiftool-mp4,exiftool,mp4,genre,kid3,kid3-cli,Rock | Jazz,Rock; Jazz,false,joined
+exiftool-mp4--mp4--artist--tinytag,exiftool-mp4,exiftool,mp4,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist; Beta Artist,false,joined
+exiftool-mp4--mp4--album_artist--tinytag,exiftool-mp4,exiftool,mp4,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album; Beta Album,false,joined
+exiftool-mp4--mp4--genre--tinytag,exiftool-mp4,exiftool,mp4,genre,tinytag,tinytag,Rock | Jazz,Rock; Jazz,false,joined
+exiftool-mp4--mp4--artist--mediainfo,exiftool-mp4,exiftool,mp4,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist; Beta Artist,false,joined
+exiftool-mp4--mp4--album_artist--mediainfo,exiftool-mp4,exiftool,mp4,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album; Beta Album,false,joined
+exiftool-mp4--mp4--genre--mediainfo,exiftool-mp4,exiftool,mp4,genre,mediainfo,mediainfo,Rock | Jazz,Rock; Jazz,false,joined
+exiftool-mp4--mp4--artist--tageditor,exiftool-mp4,exiftool,mp4,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist; Beta Artist,false,joined
+exiftool-mp4--mp4--album_artist--tageditor,exiftool-mp4,exiftool,mp4,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album; Beta Album,false,joined
+exiftool-mp4--mp4--genre--tageditor,exiftool-mp4,exiftool,mp4,genre,tageditor,tageditor,Rock | Jazz,Rock; Jazz,false,joined
+metaflac-flac--flac--artist--mutagen,metaflac-flac,metaflac,flac,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+metaflac-flac--flac--album_artist--mutagen,metaflac-flac,metaflac,flac,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+metaflac-flac--flac--genre--mutagen,metaflac-flac,metaflac,flac,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+metaflac-flac--flac--artist--ffprobe,metaflac-flac,metaflac,flac,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist;Beta Artist,false,joined
+metaflac-flac--flac--album_artist--ffprobe,metaflac-flac,metaflac,flac,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album;Beta Album,false,joined
+metaflac-flac--flac--genre--ffprobe,metaflac-flac,metaflac,flac,genre,ffprobe,ffprobe,Rock | Jazz,Rock;Jazz,false,joined
+metaflac-flac--flac--artist--exiftool,metaflac-flac,metaflac,flac,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+metaflac-flac--flac--album_artist--exiftool,metaflac-flac,metaflac,flac,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+metaflac-flac--flac--genre--exiftool,metaflac-flac,metaflac,flac,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+metaflac-flac--flac--artist--taglib,metaflac-flac,metaflac,flac,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+metaflac-flac--flac--album_artist--taglib,metaflac-flac,metaflac,flac,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+metaflac-flac--flac--genre--taglib,metaflac-flac,metaflac,flac,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+metaflac-flac--flac--artist--kid3,metaflac-flac,metaflac,flac,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+metaflac-flac--flac--album_artist--kid3,metaflac-flac,metaflac,flac,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album,false,first_only
+metaflac-flac--flac--genre--kid3,metaflac-flac,metaflac,flac,genre,kid3,kid3-cli,Rock | Jazz,Rock,false,first_only
+metaflac-flac--flac--artist--tinytag,metaflac-flac,metaflac,flac,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+metaflac-flac--flac--album_artist--tinytag,metaflac-flac,metaflac,flac,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+metaflac-flac--flac--genre--tinytag,metaflac-flac,metaflac,flac,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+metaflac-flac--flac--artist--mediainfo,metaflac-flac,metaflac,flac,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+metaflac-flac--flac--album_artist--mediainfo,metaflac-flac,metaflac,flac,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+metaflac-flac--flac--genre--mediainfo,metaflac-flac,metaflac,flac,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+metaflac-flac--flac--artist--tageditor,metaflac-flac,metaflac,flac,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+metaflac-flac--flac--album_artist--tageditor,metaflac-flac,metaflac,flac,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+metaflac-flac--flac--genre--tageditor,metaflac-flac,metaflac,flac,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+flac-flac--flac--artist--mutagen,flac-flac,flac,flac,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+flac-flac--flac--album_artist--mutagen,flac-flac,flac,flac,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+flac-flac--flac--genre--mutagen,flac-flac,flac,flac,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+flac-flac--flac--artist--ffprobe,flac-flac,flac,flac,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist;Beta Artist,false,joined
+flac-flac--flac--album_artist--ffprobe,flac-flac,flac,flac,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album;Beta Album,false,joined
+flac-flac--flac--genre--ffprobe,flac-flac,flac,flac,genre,ffprobe,ffprobe,Rock | Jazz,Rock;Jazz,false,joined
+flac-flac--flac--artist--exiftool,flac-flac,flac,flac,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+flac-flac--flac--album_artist--exiftool,flac-flac,flac,flac,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+flac-flac--flac--genre--exiftool,flac-flac,flac,flac,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+flac-flac--flac--artist--taglib,flac-flac,flac,flac,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+flac-flac--flac--album_artist--taglib,flac-flac,flac,flac,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+flac-flac--flac--genre--taglib,flac-flac,flac,flac,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+flac-flac--flac--artist--kid3,flac-flac,flac,flac,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+flac-flac--flac--album_artist--kid3,flac-flac,flac,flac,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album,false,first_only
+flac-flac--flac--genre--kid3,flac-flac,flac,flac,genre,kid3,kid3-cli,Rock | Jazz,Rock,false,first_only
+flac-flac--flac--artist--tinytag,flac-flac,flac,flac,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+flac-flac--flac--album_artist--tinytag,flac-flac,flac,flac,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+flac-flac--flac--genre--tinytag,flac-flac,flac,flac,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+flac-flac--flac--artist--mediainfo,flac-flac,flac,flac,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+flac-flac--flac--album_artist--mediainfo,flac-flac,flac,flac,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+flac-flac--flac--genre--mediainfo,flac-flac,flac,flac,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+flac-flac--flac--artist--tageditor,flac-flac,flac,flac,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+flac-flac--flac--album_artist--tageditor,flac-flac,flac,flac,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+flac-flac--flac--genre--tageditor,flac-flac,flac,flac,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+opusenc-opus--opus--artist--mutagen,opusenc-opus,opusenc,opus,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+opusenc-opus--opus--album_artist--mutagen,opusenc-opus,opusenc,opus,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+opusenc-opus--opus--genre--mutagen,opusenc-opus,opusenc,opus,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+opusenc-opus--opus--artist--ffprobe,opusenc-opus,opusenc,opus,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist;Beta Artist,false,joined
+opusenc-opus--opus--album_artist--ffprobe,opusenc-opus,opusenc,opus,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album;Beta Album,false,joined
+opusenc-opus--opus--genre--ffprobe,opusenc-opus,opusenc,opus,genre,ffprobe,ffprobe,Rock | Jazz,Rock;Jazz,false,joined
+opusenc-opus--opus--artist--exiftool,opusenc-opus,opusenc,opus,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+opusenc-opus--opus--album_artist--exiftool,opusenc-opus,opusenc,opus,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+opusenc-opus--opus--genre--exiftool,opusenc-opus,opusenc,opus,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+opusenc-opus--opus--artist--taglib,opusenc-opus,opusenc,opus,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+opusenc-opus--opus--album_artist--taglib,opusenc-opus,opusenc,opus,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+opusenc-opus--opus--genre--taglib,opusenc-opus,opusenc,opus,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+opusenc-opus--opus--artist--kid3,opusenc-opus,opusenc,opus,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+opusenc-opus--opus--album_artist--kid3,opusenc-opus,opusenc,opus,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album,false,first_only
+opusenc-opus--opus--genre--kid3,opusenc-opus,opusenc,opus,genre,kid3,kid3-cli,Rock | Jazz,Rock,false,first_only
+opusenc-opus--opus--artist--tinytag,opusenc-opus,opusenc,opus,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+opusenc-opus--opus--album_artist--tinytag,opusenc-opus,opusenc,opus,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+opusenc-opus--opus--genre--tinytag,opusenc-opus,opusenc,opus,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+opusenc-opus--opus--artist--mediainfo,opusenc-opus,opusenc,opus,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+opusenc-opus--opus--album_artist--mediainfo,opusenc-opus,opusenc,opus,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+opusenc-opus--opus--genre--mediainfo,opusenc-opus,opusenc,opus,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+opusenc-opus--opus--artist--tageditor,opusenc-opus,opusenc,opus,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+opusenc-opus--opus--album_artist--tageditor,opusenc-opus,opusenc,opus,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+opusenc-opus--opus--genre--tageditor,opusenc-opus,opusenc,opus,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree
+opustags-opus--opus--artist--mutagen,opustags-opus,opustags,opus,artist,mutagen,mutagen,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+opustags-opus--opus--album_artist--mutagen,opustags-opus,opustags,opus,album_artist,mutagen,mutagen,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+opustags-opus--opus--genre--mutagen,opustags-opus,opustags,opus,genre,mutagen,mutagen,Rock | Jazz,Rock | Jazz,true,agree
+opustags-opus--opus--artist--ffprobe,opustags-opus,opustags,opus,artist,ffprobe,ffprobe,Alpha Artist | Beta Artist,Alpha Artist;Beta Artist,false,joined
+opustags-opus--opus--album_artist--ffprobe,opustags-opus,opustags,opus,album_artist,ffprobe,ffprobe,Alpha Album | Beta Album,Alpha Album;Beta Album,false,joined
+opustags-opus--opus--genre--ffprobe,opustags-opus,opustags,opus,genre,ffprobe,ffprobe,Rock | Jazz,Rock;Jazz,false,joined
+opustags-opus--opus--artist--exiftool,opustags-opus,opustags,opus,artist,exiftool,exiftool,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+opustags-opus--opus--album_artist--exiftool,opustags-opus,opustags,opus,album_artist,exiftool,exiftool,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+opustags-opus--opus--genre--exiftool,opustags-opus,opustags,opus,genre,exiftool,exiftool,Rock | Jazz,Rock | Jazz,true,agree
+opustags-opus--opus--artist--taglib,opustags-opus,opustags,opus,artist,taglib,taglib,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+opustags-opus--opus--album_artist--taglib,opustags-opus,opustags,opus,album_artist,taglib,taglib,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+opustags-opus--opus--genre--taglib,opustags-opus,opustags,opus,genre,taglib,taglib,Rock | Jazz,Rock | Jazz,true,agree
+opustags-opus--opus--artist--kid3,opustags-opus,opustags,opus,artist,kid3,kid3-cli,Alpha Artist | Beta Artist,Alpha Artist,false,first_only
+opustags-opus--opus--album_artist--kid3,opustags-opus,opustags,opus,album_artist,kid3,kid3-cli,Alpha Album | Beta Album,Alpha Album,false,first_only
+opustags-opus--opus--genre--kid3,opustags-opus,opustags,opus,genre,kid3,kid3-cli,Rock | Jazz,Rock,false,first_only
+opustags-opus--opus--artist--tinytag,opustags-opus,opustags,opus,artist,tinytag,tinytag,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+opustags-opus--opus--album_artist--tinytag,opustags-opus,opustags,opus,album_artist,tinytag,tinytag,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+opustags-opus--opus--genre--tinytag,opustags-opus,opustags,opus,genre,tinytag,tinytag,Rock | Jazz,Rock | Jazz,true,agree
+opustags-opus--opus--artist--mediainfo,opustags-opus,opustags,opus,artist,mediainfo,mediainfo,Alpha Artist | Beta Artist,Alpha Artist / Beta Artist,false,joined
+opustags-opus--opus--album_artist--mediainfo,opustags-opus,opustags,opus,album_artist,mediainfo,mediainfo,Alpha Album | Beta Album,Alpha Album / Beta Album,false,joined
+opustags-opus--opus--genre--mediainfo,opustags-opus,opustags,opus,genre,mediainfo,mediainfo,Rock | Jazz,Rock / Jazz,false,joined
+opustags-opus--opus--artist--tageditor,opustags-opus,opustags,opus,artist,tageditor,tageditor,Alpha Artist | Beta Artist,Alpha Artist | Beta Artist,true,agree
+opustags-opus--opus--album_artist--tageditor,opustags-opus,opustags,opus,album_artist,tageditor,tageditor,Alpha Album | Beta Album,Alpha Album | Beta Album,true,agree
+opustags-opus--opus--genre--tageditor,opustags-opus,opustags,opus,genre,tageditor,tageditor,Rock | Jazz,Rock | Jazz,true,agree

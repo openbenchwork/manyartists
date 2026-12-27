@@ -1,0 +1,149 @@
+{
+  "tools": {
+    "mutagen": {
+      "version": "1.48.1",
+      "version_source": "importlib.metadata",
+      "pin": "1.48.1",
+      "raw": "mutagen.version_string=1.48.1"
+    },
+    "tinytag": {
+      "version": "2.3.4",
+      "version_source": "importlib.metadata",
+      "pin": "2.3.4"
+    },
+    "eyeD3": {
+      "version": "0.9.11",
+      "version_source": "importlib.metadata",
+      "pin": "0.9.11"
+    },
+    "ffmpeg": {
+      "version": "7.0.2-static",
+      "version_source": "binary -version",
+      "pin": "7.0.2",
+      "sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+      "binary": ".runtime/ffmpeg/ffmpeg",
+      "raw": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers"
+    },
+    "ffprobe": {
+      "version": "7.0.2-static",
+      "version_source": "binary -version",
+      "pin": "7.0.2",
+      "sha256": "4f231a1960d83e403d08f7971e271707bec278a9ae18e21b8b5b03186668450d",
+      "binary": ".runtime/ffmpeg/ffprobe",
+      "raw": "ffprobe version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2024 the FFmpeg developers"
+    },
+    "exiftool": {
+      "version": "13.71",
+      "version_source": "perl exiftool -ver",
+      "pin": "13.71",
+      "sha256": "0dd0bf268fe9ed057e24c74921664f3f60d630f7a7fdc78905542c619ff1b41e",
+      "binary": ".runtime/exiftool/exiftool",
+      "raw": "13.71"
+    },
+    "monkeys-audio-mac": {
+      "version": "13.73",
+      "version_source": "binary banner",
+      "pin": "13.73",
+      "sha256": "0b7a5b33f919b7739ff50c38b4db6fd799c99d6fe8fb7da2f15cae2973e22284",
+      "binary": ".runtime/bin/mac",
+      "raw": "--- Monkey's Audio Console Front End (v 13.73) Copyright 2000-2027 Matthew T. Ashland ---\nProper Usage: [EXE] [Input File] [Output File] [Mode]\n\nModes:\n    Compress (fast): '-c1000'\n    Compress (normal): '-c2000'\n    Compress (high): '-c3000'\n    Compress (extra high): '-c4000'\n    Compress (insane"
+    },
+    "taglib": {
+      "version": "2.2.1",
+      "version_source": "taglib_cli version (TagLib compile-time)",
+      "pin": "2.2.1",
+      "sha256": "6c8196bf50b06b45abfb5cad0a860842dfb64fa11e3b59e5692dd7e0f1bd080e",
+      "binary": ".runtime/bin/taglib_cli",
+      "raw": "2.2.1"
+    },
+    "kid3-cli": {
+      "version": "3.9.7",
+      "version_source": "kid3-cli --help",
+      "pin": "3.9.7",
+      "sha256": "97fd1595a6de2650d2b68c95fc85ef0fea6a72d439fbba421f8dc9391cb53919",
+      "binary": ".runtime/root/usr/bin/kid3-cli",
+      "raw": "kid3-cli 3.9.7 (c) 2025 Urs Fleisch"
+    },
+    "mediainfo": {
+      "version": "26.01",
+      "version_source": "mediainfo --Version",
+      "pin": "26.01",
+      "sha256": "948e20c5ad5966d64df4c276aabfe5d71f79e9f8eb16dfc4a6812e7a0aa511b9",
+      "binary": ".runtime/root/usr/bin/mediainfo",
+      "raw": "MediaInfo Command line, "
+    },
+    "flac": {
+      "version": "1.5.0",
+      "version_source": "flac --version",
+      "pin": "1.5.0",
+      "sha256": "ec055c20ffffa4260bd13e1a9ce2022706c86709d4ad6c1b55ce4c2ff9e61c96",
+      "binary": ".runtime/root/usr/bin/flac",
+      "raw": "flac 1.5.0"
+    },
+    "metaflac": {
+      "version": "1.5.0",
+      "version_source": "metaflac --version",
+      "pin": "1.5.0",
+      "sha256": "f45b8001009a8dd709a1449cce53681d28e45a602fd7029a6b72715abacb6aef",
+      "binary": ".runtime/root/usr/bin/metaflac",
+      "raw": "metaflac 1.5.0"
+    },
+    "opusenc": {
+      "version": "0.2",
+      "version_source": "opusenc --version",
+      "pin": "0.2",
+      "sha256": "630653e25d158db48e939ff1407558235cd41a8197229ed2f0ca3312ebd09a7e",
+      "binary": ".runtime/root/usr/bin/opusenc",
+      "raw": "opusenc opus-tools 0.2 (using libopus 1.6.1)"
+    },
+    "opustags": {
+      "version": "1.10.1",
+      "version_source": "opustags --help",
+      "pin": "1.10.1",
+      "sha256": "85dfca8371b6452d0efdfd9dfd649e76c904661ffe208edcafcb0d60d5a35af5",
+      "binary": ".runtime/root/usr/bin/opustags",
+      "raw": "opustags version 1.10.1"
+    },
+    "id3v2": {
+      "version": "0.1.12",
+      "version_source": "id3v2 --version",
+      "pin": "0.1.12",
+      "sha256": "eb31b7dac8c9e5b5737b251920f3a057a8346276d3286888701f5eae91fd015f",
+      "binary": ".runtime/root/usr/bin/id3v2",
+      "raw": "./.runtime/root/usr/bin/id3v2 0.1.12"
+    },
+    "tageditor": {
+      "version": "3.9.12",
+      "version_source": "tageditor --help",
+      "pin": "3.9.12",
+      "sha256": "4dbb14e5307b6f193a2ddaeb6f22191786cda940f9c14e5b59872a27e8efe1b5",
+      "binary": ".runtime/tageditor",
+      "raw": "\u001b[1mTag Editor, version 3.9.12"
+    },
+    "atomicparsley": {
+      "version": "20240608.083822.1ed9031",
+      "version_source": "setup pins.json (pinned Ubuntu package)",
+      "pin": "20240608.083822.1ed9031",
+      "sha256": "370fc4f7975ff98faae08d042a862fb23188f931a01268c06b604fe24749d54e",
+      "binary": ".runtime/root/usr/bin/AtomicParsley"
+    }
+  },
+  "formats": [
+    "mp3",
+    "mp4",
+    "flac",
+    "opus",
+    "ape"
+  ],
+  "reader_tools": {
+    "mutagen": "mutagen",
+    "ffprobe": "ffprobe",
+    "exiftool": "exiftool",
+    "taglib": "taglib",
+    "kid3": "kid3-cli",
+    "tinytag": "tinytag",
+    "mediainfo": "mediainfo",
+    "tageditor": "tageditor"
+  },
+  "note": "Versions probed live from installed binaries/libraries at report generation time."
+}

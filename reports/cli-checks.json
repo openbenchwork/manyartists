@@ -1,0 +1,127 @@
+{
+  "known_lossy_classified": true,
+  "known_compatible_classified": true,
+  "checks": [
+    {
+      "profile": "mutagen-mp3-v24",
+      "format": "mp3",
+      "reader": "ffprobe",
+      "command": "python -m manyartists.cli check --profile mutagen-mp3-v24 --format mp3 --reader ffprobe --json",
+      "returncode": 2,
+      "observed_verdict": "lossy",
+      "result": {
+        "exit_code": 2,
+        "fields": {
+          "album_artist": {
+            "agree": false,
+            "expected": [
+              "Alpha Album",
+              "Beta Album"
+            ],
+            "loss_mode": "first_only",
+            "observed": [
+              "Alpha Album"
+            ]
+          },
+          "artist": {
+            "agree": false,
+            "expected": [
+              "Alpha Artist",
+              "Beta Artist"
+            ],
+            "loss_mode": "first_only",
+            "observed": [
+              "Alpha Artist"
+            ]
+          },
+          "genre": {
+            "agree": false,
+            "expected": [
+              "Rock",
+              "Jazz"
+            ],
+            "loss_mode": "first_only",
+            "observed": [
+              "Rock"
+            ]
+          }
+        },
+        "format": "mp3",
+        "lossy_fields": [
+          "album_artist",
+          "artist",
+          "genre"
+        ],
+        "matrix_source": "reports/matrix.json",
+        "pipeline": "mutagen-mp3-v24|mp3|ffprobe",
+        "profile": "mutagen-mp3-v24",
+        "reader": "ffprobe",
+        "reader_tool": "ffprobe",
+        "verdict": "lossy",
+        "writer_tool": "mutagen"
+      },
+      "expected_verdict": "lossy",
+      "classified_correctly": true
+    },
+    {
+      "profile": "mutagen-flac",
+      "format": "flac",
+      "reader": "mutagen",
+      "command": "python -m manyartists.cli check --profile mutagen-flac --format flac --reader mutagen --json",
+      "returncode": 0,
+      "observed_verdict": "compatible",
+      "result": {
+        "exit_code": 0,
+        "fields": {
+          "album_artist": {
+            "agree": true,
+            "expected": [
+              "Alpha Album",
+              "Beta Album"
+            ],
+            "loss_mode": "agree",
+            "observed": [
+              "Alpha Album",
+              "Beta Album"
+            ]
+          },
+          "artist": {
+            "agree": true,
+            "expected": [
+              "Alpha Artist",
+              "Beta Artist"
+            ],
+            "loss_mode": "agree",
+            "observed": [
+              "Alpha Artist",
+              "Beta Artist"
+            ]
+          },
+          "genre": {
+            "agree": true,
+            "expected": [
+              "Rock",
+              "Jazz"
+            ],
+            "loss_mode": "agree",
+            "observed": [
+              "Rock",
+              "Jazz"
+            ]
+          }
+        },
+        "format": "flac",
+        "lossy_fields": [],
+        "matrix_source": "reports/matrix.json",
+        "pipeline": "mutagen-flac|flac|mutagen",
+        "profile": "mutagen-flac",
+        "reader": "mutagen",
+        "reader_tool": "mutagen",
+        "verdict": "compatible",
+        "writer_tool": "mutagen"
+      },
+      "expected_verdict": "compatible",
+      "classified_correctly": true
+    }
+  ]
+}
